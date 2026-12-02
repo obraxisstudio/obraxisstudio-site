@@ -67,7 +67,6 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
   pointer-events: none;
 }
 .hero h1 { margin: 0; }
-.hero .logo { width: min(440px, 78vw); margin: 0 auto; }
 .hero .phrase {
   font-family: var(--titre); font-weight: 300; text-transform: uppercase;
   letter-spacing: 0.28em; color: var(--argent); font-size: clamp(13px, 2.4vw, 16px);
@@ -166,3 +165,52 @@ h3 {
 .projet.banniere .image img { height: auto; object-fit: contain; }
 .projet.banniere .corps { padding: 32px 40px 36px; }
 @media (max-width: 820px) { .projet.banniere .corps { padding: 28px 24px 32px; } }
+
+/* ===== Logo animé « Tracé » (chantier 8) : joue une fois par visite ; sans JS / mouvement réduit = logo fixe ===== */
+.logo-anime {
+  position: relative; display: block;
+  width: min(440px, 78vw); aspect-ratio: 785.25 / 392;
+  margin: 0 auto;
+}
+.logo-anime svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.logo-anime .c-lueur { opacity: 0; transform-origin: 50% 10%; pointer-events: none; }
+.logo-anime .c-arcs { transform-origin: 50% 30%; }
+.logo-anime .c-lignes { transform-origin: 50% 50%; }
+.logo-anime .reflet { opacity: 0; }
+.anim-v3 { --sortie: cubic-bezier(.22, 1, .36, 1); --douce: cubic-bezier(.45, 0, .2, 1); }
+.anim-v3 .c-mot path { animation: obx-trace 1s var(--douce) calc(.1s + var(--i) * .08s) backwards; }
+.anim-v3 .c-lueur  { animation: obx-lueur 1.7s var(--douce) .75s backwards; }
+.anim-v3 .c-arcs   { animation: obx-arcs-leve 1.15s var(--sortie) .9s backwards; }
+.anim-v3 .c-lignes { animation: obx-lignes 1s var(--sortie) 1.35s backwards; }
+.anim-v3 .c-studio { animation: obx-monte .85s var(--sortie) 1.5s backwards; }
+.anim-v3 .suite-1  { animation: obx-suite .9s var(--sortie) 1.7s backwards; }
+.anim-v3 .suite-2  { animation: obx-suite .9s var(--sortie) 1.9s backwards; }
+
+@keyframes obx-lueur {
+  0%   { opacity: 0; transform: translateY(12%) scale(.45, .6); }
+  42%  { opacity: .85; transform: none; }
+  100% { opacity: 0; transform: scale(1.12); }
+}
+@keyframes obx-arcs-leve {
+  from { opacity: 0; transform: translateY(7%) scaleX(.55); }
+  to   { opacity: 1; transform: none; }
+}
+@keyframes obx-monte {
+  from { opacity: 0; transform: translateY(3%); }
+  to   { opacity: 1; transform: none; }
+}
+@keyframes obx-lignes {
+  from { opacity: 0; transform: scaleX(0); }
+  to   { opacity: 1; transform: none; }
+}
+@keyframes obx-trace {
+  from { stroke-dasharray: 1; stroke-dashoffset: 1; }
+  to   { stroke-dasharray: 1; stroke-dashoffset: 0; }
+}
+@keyframes obx-suite {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .logo-anime *, .suite-1, .suite-2 { animation: none !important; }
+}
