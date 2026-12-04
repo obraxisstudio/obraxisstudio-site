@@ -222,3 +222,25 @@ button.bouton { cursor: pointer; line-height: inherit; margin: 0; }
 @media (prefers-reduced-motion: reduce) {
   .logo-anime *, .suite-1, .suite-2 { animation: none !important; }
 }
+
+/* Vidéo de présentation (bouton sous le logo + fenêtre) */
+.hero .actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; }
+.bouton .triangle {
+  display: inline-block; width: 0; height: 0; margin-right: 10px; vertical-align: -1px;
+  border-left: 9px solid var(--lueur); border-top: 5.5px solid transparent; border-bottom: 5.5px solid transparent;
+}
+.video-fenetre {
+  width: min(92vw, 1280px); max-width: none; padding: 0; border: 1px solid var(--ligne); border-radius: 14px;
+  background: #000; color: var(--blanc); overflow: visible;
+}
+.video-fenetre::backdrop { background: rgba(15, 17, 22, 0.88); }
+.video-fenetre video { display: block; width: 100%; height: auto; border-radius: 14px; background: #000; }
+.video-fermer {
+  position: absolute; top: -52px; right: 0; width: 44px; height: 44px; border-radius: 50%;
+  border: 1px solid var(--ligne); background: var(--nuit); color: var(--blanc);
+  font-size: 28px; line-height: 1; cursor: pointer;
+}
+.video-fermer:hover, .video-fermer:focus-visible { border-color: var(--lueur); color: var(--lueur); }
+@media (max-width: 560px) {
+  .video-fenetre { width: calc(100vw - 32px); }
+}

@@ -56,7 +56,7 @@
 </span>
 </h1>
       <p class="phrase suite-1">Studio indépendant de jeux vidéo et de sites web</p>
-      <div class="actions suite-2"><a class="bouton" href="#projets">Voir les projets</a></div>
+      <div class="actions suite-2"><a class="bouton" href="#projets">Voir les projets</a><button type="button" class="bouton discret" id="video-ouvrir" aria-haspopup="dialog"><span class="triangle" aria-hidden="true"></span>Voir la vidéo</button></div>
     </div>
   </div>
 
@@ -129,6 +129,20 @@ function dire(x){m.textContent="";clearTimeout(t);setTimeout(function(){m.textCo
 function vieux(){var z=document.createElement("textarea");z.value=adr;z.setAttribute("readonly","");z.style.position="fixed";z.style.opacity="0";document.body.appendChild(z);z.select();var r=false;try{r=document.execCommand("copy")}catch(e){}document.body.removeChild(z);return r}
 function echec(){try{var s=window.getSelection(),g=document.createRange();g.selectNodeContents(a);s.removeAllRanges();s.addRange(g)}catch(e){}dire("Copie bloquée par le navigateur : l'adresse est sélectionnée, faites Ctrl+C (ou un appui long sur téléphone).")}
 b.addEventListener("click",function(){if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(adr).then(function(){dire('Adresse copiée !')},function(){vieux()?dire('Adresse copiée !'):echec()})}else{vieux()?dire('Adresse copiée !'):echec()}})})();
+</script>
+<dialog class="video-fenetre" id="video-fenetre" aria-label="Vidéo de présentation d'Obraxis Studio">
+  <button type="button" class="video-fermer" id="video-fermer" aria-label="Fermer la vidéo">&times;</button>
+  <video id="video" controls preload="none" playsinline poster="video/apercu.jpg" width="1920" height="1080">
+    <source src="video/obraxis-presentation-fr.mp4" type="video/mp4">
+  </video>
+</dialog>
+<script>
+(function(){var d=document.getElementById("video-fenetre"),o=document.getElementById("video-ouvrir"),f=document.getElementById("video-fermer"),v=document.getElementById("video");if(!d||!o||!f||!v)return;
+if(typeof d.showModal!=="function"){o.addEventListener("click",function(){location.href=v.querySelector("source").getAttribute("src")});return}
+o.addEventListener("click",function(){d.showModal();var p=v.play();if(p&&p.catch)p.catch(function(){})});
+f.addEventListener("click",function(){d.close()});
+d.addEventListener("click",function(e){if(e.target===d)d.close()});
+d.addEventListener("close",function(){v.pause();o.focus()})})();
 </script>
 </body>
 </html>
