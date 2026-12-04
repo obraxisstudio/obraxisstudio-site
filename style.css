@@ -244,3 +244,67 @@ button.bouton { cursor: pointer; line-height: inherit; margin: 0; }
 @media (max-width: 560px) {
   .video-fenetre { width: calc(100vw - 32px); }
 }
+
+/* ===== Services (chantier 23) ===== */
+.page-tete { padding: 120px 0 64px; text-align: center; background: radial-gradient(ellipse 70% 60% at 50% 30%, rgba(30, 42, 61, 0.95), transparent 70%), var(--nuit); }
+.page-tete h1 { font-family: var(--titre); font-weight: 300; text-transform: uppercase; letter-spacing: 0.14em; font-size: clamp(30px, 5.4vw, 48px); line-height: 1.15; margin: 0 0 20px; }
+.page-tete p { color: var(--argent); max-width: 36em; margin: 0 auto; font-size: 18px; }
+.page-tete .actions { margin-top: 36px; display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; }
+.forfaits { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; align-items: stretch; }
+.forfait { background: var(--bleu-nuit); border: 1px solid var(--ligne); border-radius: 18px; padding: 32px 28px; display: flex; flex-direction: column; }
+.forfait.vedette { border-color: rgba(233, 185, 110, 0.6); }
+.forfait h3 { margin-top: 14px; font-size: 21px; }
+.forfait .prix { font-family: var(--titre); font-size: 34px; font-weight: 400; margin: 4px 0 4px; color: var(--blanc); }
+.forfait .prix small { font-size: 15px; color: var(--argent); letter-spacing: 0.04em; }
+.forfait .pour { color: var(--argent); font-size: 15px; margin: 0 0 20px; }
+.forfait ul { list-style: none; padding: 0; margin: 0 0 28px; flex: 1; }
+.forfait li { padding: 7px 0 7px 24px; position: relative; font-size: 16px; border-top: 1px solid var(--ligne); }
+.forfait li::before { content: ""; position: absolute; left: 4px; top: 17px; width: 7px; height: 7px; border-radius: 50%; background: var(--lueur); }
+.forfait .bouton { text-align: center; }
+.note { color: var(--argent); font-size: 15px; margin: 28px 0 0; }
+.etapes { list-style: none; counter-reset: e; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+.etapes li { counter-increment: e; border-top: 1px solid var(--lueur); padding-top: 18px; }
+.etapes li::before { content: counter(e, decimal-leading-zero); font-family: var(--titre); color: var(--lueur); letter-spacing: 0.2em; font-size: 14px; display: block; margin-bottom: 6px; }
+.etapes strong { display: block; font-family: var(--titre); font-weight: 400; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 6px; }
+.etapes span { color: var(--argent); font-size: 15px; }
+.creations { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.creation { background: var(--bleu-nuit); border: 1px solid var(--ligne); border-radius: 18px; overflow: hidden; display: flex; flex-direction: column; }
+.creation img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; object-position: left top; background: var(--nuit); }
+.creation .corps { padding: 22px 24px 26px; flex: 1; display: flex; flex-direction: column; align-items: flex-start; }
+.creation h3 { font-size: 19px; margin: 12px 0 8px; }
+.creation p { color: var(--argent); font-size: 15px; margin: 0 0 18px; flex: 1; }
+.creation .statut { font-size: 14px; margin: 0; }
+.formulaire { max-width: 640px; margin: 0 auto; text-align: left; }
+.formulaire .champ { margin-bottom: 18px; }
+.formulaire label { display: block; font-size: 15px; margin-bottom: 6px; }
+.formulaire .facultatif { color: var(--argent); font-size: 14px; }
+.formulaire input[type=text], .formulaire input[type=email], .formulaire select, .formulaire textarea {
+  width: 100%; font: inherit; font-size: 16px; color: var(--blanc); background: var(--bleu-nuit);
+  border: 1px solid rgba(169, 174, 183, 0.75); border-radius: 10px; padding: 12px 14px; min-height: 48px;
+}
+.formulaire textarea { min-height: 140px; resize: vertical; }
+.formulaire input:focus-visible, .formulaire select:focus-visible, .formulaire textarea:focus-visible { outline: 2px solid var(--lueur); outline-offset: 1px; }
+.formulaire .consent { display: flex; gap: 12px; align-items: flex-start; font-size: 15px; color: var(--argent); }
+.formulaire .consent input { width: 22px; height: 22px; margin: 2px 0 0; flex: none; accent-color: var(--lueur); }
+.formulaire .avis { font-size: 14px; color: var(--argent); border-left: 2px solid var(--lueur); padding: 4px 0 4px 14px; margin: 0 0 20px; }
+.formulaire .pot { position: absolute; left: -9999px; }
+.formulaire button { margin-top: 8px; }
+.formulaire .msg { margin-top: 16px; min-height: 1.65em; color: var(--lueur); }
+.formulaire[hidden], .repli[hidden] { display: none; }
+.repli { text-align: center; }
+.pied .liens { display: flex; gap: 20px; flex-wrap: wrap; }
+.texte-long { max-width: 760px; }
+.texte-long h2 { font-size: clamp(20px, 3vw, 26px); margin: 48px 0 16px; }
+.texte-long p, .texte-long li { color: #D4D7DD; }
+.texte-long .maj { color: var(--argent); font-size: 15px; }
+@media (max-width: 960px) {
+  .forfaits, .creations { grid-template-columns: 1fr; max-width: 560px; margin: 0 auto; }
+  .etapes { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 560px) {
+  .etapes { grid-template-columns: 1fr; }
+  .page-tete { padding: 88px 0 48px; }
+}
+.h1-texte { font-family: var(--titre); font-weight: 300; text-transform: uppercase; letter-spacing: 0.12em; font-size: clamp(28px, 5vw, 42px); line-height: 1.2; margin: 0 0 12px; }
+.creation .statut::before { content: ""; display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--lueur); margin-right: 10px; vertical-align: 2px; }
+.forfait .etiquette, .creation .etiquette { align-self: flex-start; }

@@ -10,4 +10,24 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://obraxisstudio.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://obraxisstudio.com/en/"/>
   </url>
+  <url>
+    <loc>https://obraxisstudio.com/services/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://obraxisstudio.com/services/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://obraxisstudio.com/en/services/"/>
+  </url>
+  <url>
+    <loc>https://obraxisstudio.com/en/services/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://obraxisstudio.com/services/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://obraxisstudio.com/en/services/"/>
+  </url>
+  <url>
+    <loc>https://obraxisstudio.com/confidentialite/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://obraxisstudio.com/confidentialite/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://obraxisstudio.com/en/privacy/"/>
+  </url>
+  <url>
+    <loc>https://obraxisstudio.com/en/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://obraxisstudio.com/confidentialite/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://obraxisstudio.com/en/privacy/"/>
+  </url>
 </urlset>
