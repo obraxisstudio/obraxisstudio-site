@@ -132,6 +132,11 @@ h3 {
 .contact { text-align: center; }
 .contact h2 { margin-bottom: 20px; }
 .contact p { margin: 0 auto 32px; max-width: 32em; }
+.courriel { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 12px; }
+button.bouton { cursor: pointer; line-height: inherit; margin: 0; }
+.bouton.copier { min-height: 44px; }
+.bouton.copier[hidden] { display: none; }
+.copie-msg { min-height: 1.65em; margin-top: 14px; color: var(--lueur); font-size: 15px; }
 
 /* Pied */
 .pied { border-top: 1px solid var(--ligne); padding: 36px 0; color: var(--argent); font-size: 14px; }

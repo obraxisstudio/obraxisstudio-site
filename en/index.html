@@ -107,7 +107,11 @@
       <p class="surtitre">Contact</p>
       <h2>Get in touch</h2>
       <p class="doux">A question, an idea, a collaboration? The studio will be glad to hear from you.</p>
-      <a class="bouton" href="mailto:contact@obraxisstudio.com">contact@obraxisstudio.com</a>
+      <div class="courriel">
+        <a class="bouton" id="adresse" href="mailto:contact@obraxisstudio.com">contact@obraxisstudio.com</a>
+        <button type="button" class="bouton discret copier" id="copier" aria-label="Copy email address" hidden>Copy</button>
+      </div>
+      <div class="copie-msg" id="copie-msg" role="status" aria-live="polite"></div>
     </div>
   </section>
 </main>
@@ -118,5 +122,13 @@
     <a href="../" hreflang="fr" lang="fr">Français</a>
   </div>
 </footer>
+<script>
+(function(){var b=document.getElementById("copier"),m=document.getElementById("copie-msg"),a=document.getElementById("adresse");if(!b||!m||!a)return;
+var adr="contact@obraxisstudio.com",t;b.hidden=false;
+function dire(x){m.textContent="";clearTimeout(t);setTimeout(function(){m.textContent=x},50);t=setTimeout(function(){m.textContent=""},6000)}
+function vieux(){var z=document.createElement("textarea");z.value=adr;z.setAttribute("readonly","");z.style.position="fixed";z.style.opacity="0";document.body.appendChild(z);z.select();var r=false;try{r=document.execCommand("copy")}catch(e){}document.body.removeChild(z);return r}
+function echec(){try{var s=window.getSelection(),g=document.createRange();g.selectNodeContents(a);s.removeAllRanges();s.addRange(g)}catch(e){}dire('Your browser blocked copying: the address is selected, press Ctrl+C (or long-press on a phone).')}
+b.addEventListener("click",function(){if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(adr).then(function(){dire('Address copied!')},function(){vieux()?dire('Address copied!'):echec()})}else{vieux()?dire('Address copied!'):echec()}})})();
+</script>
 </body>
 </html>
