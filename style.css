@@ -49,6 +49,9 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 }
 .nav a:hover { color: var(--blanc); text-decoration: none; }
 .nav .langue { border: 1px solid var(--ligne); border-radius: 999px; padding: 4px 12px; color: var(--blanc); }
+/* Zone cliquable agrandie (au moins 24 px de haut), invisible : l'apparence ne change pas */
+.nav a { position: relative; }
+.nav a::after { content: ""; position: absolute; top: -8px; bottom: -8px; left: -6px; right: -6px; }
 
 /* Accueil */
 .hero {
@@ -115,7 +118,7 @@ h3 {
 .projet:nth-child(even) .corps { padding: 40px 0 40px 40px; }
 .etiquette {
   display: inline-block; font-family: var(--titre); font-weight: 500;
-  text-transform: uppercase; letter-spacing: 0.2em; font-size: 11px;
+  text-transform: uppercase; letter-spacing: 0.2em; font-size: 12px;
   color: var(--lueur); border: 1px solid rgba(233, 185, 110, 0.45); border-radius: 999px; padding: 3px 12px;
 }
 .projet p { color: var(--argent); margin: 0 0 24px; }
