@@ -44,4 +44,14 @@
     <image:image><image:loc>https://obraxisstudio.com/img/le-signal/partage.jpg</image:loc></image:image>
     <image:image><image:loc>https://obraxisstudio.com/img/le-signal/station.jpg</image:loc></image:image>
   </url>
+  <url>
+    <loc>https://obraxisstudio.com/le-signal/presse/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://obraxisstudio.com/le-signal/presse/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://obraxisstudio.com/en/le-signal/press/"/>
+  </url>
+  <url>
+    <loc>https://obraxisstudio.com/en/le-signal/press/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://obraxisstudio.com/le-signal/presse/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://obraxisstudio.com/en/le-signal/press/"/>
+  </url>
 </urlset>

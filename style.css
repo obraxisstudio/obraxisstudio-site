@@ -321,7 +321,8 @@ button.bouton { cursor: pointer; line-height: inherit; margin: 0; }
 .jeu-tete .jeu-statut { font-size: 14px; letter-spacing: 0.06em; margin-top: 18px; color: var(--argent); }
 .jeu-tete .jeu-statut::before { content: ""; display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--lueur); margin-right: 10px; vertical-align: 2px; }
 .jeu-banniere { margin: 0; border-top: 1px solid var(--ligne); border-bottom: 1px solid var(--ligne); background: #000; }
-.jeu-banniere img { width: 100%; height: auto; max-height: 620px; object-fit: cover; }
+/* Image recadrée pour que la station soit au centre, sous le titre (chantier 62) */
+.jeu-banniere img { width: 100%; height: auto; aspect-ratio: 2.6; max-height: 760px; object-fit: cover; object-position: 100% 50%; }
 .jeu-phrase { font-family: var(--titre); font-weight: 300; font-size: clamp(20px, 3vw, 26px); line-height: 1.4; color: var(--blanc) !important; border-left: 2px solid var(--lueur); padding-left: 18px; margin: 32px 0; }
 #histoire h2 { text-transform: none; letter-spacing: 0.04em; }
 #histoire h2 { margin-bottom: 28px; }
@@ -344,5 +345,36 @@ button.bouton { cursor: pointer; line-height: inherit; margin: 0; }
 .projet .statut + .bouton, .creation .statut + .bouton { margin-top: 20px; }
 .lien-titre { color: inherit; }
 .lien-titre:hover { color: var(--lueur); }
-@media (max-width: 560px) { .jeu-banniere img { height: 230px; object-position: 58% 50%; } }
+@media (max-width: 560px) { .jeu-banniere img { height: 230px; aspect-ratio: auto; object-position: 67% 50%; } }
 .projet .image > a { display: block; height: 100%; }
+
+/* ===== Page Presse de Le Signal (chantier 62) ===== */
+.presse-fiche { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 40px; margin: 0; max-width: 860px; }
+.presse-fiche > div { display: flex; gap: 16px; padding: 12px 0; border-top: 1px solid var(--ligne); }
+.presse-fiche dt { flex: 0 0 9.5em; color: var(--argent); font-size: 15px; }
+.presse-fiche dd { margin: 0; color: var(--blanc); overflow-wrap: anywhere; }
+.presse-citation { font-size: 19px; color: var(--blanc) !important; border-left: 2px solid var(--lueur); padding-left: 18px; }
+.presse-note { margin-top: 24px; font-size: 15px; }
+.presse-intro { margin: -28px 0 32px; max-width: 46em; }
+.presse-grille { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 28px; }
+.presse-fichier { margin: 0; border: 1px solid var(--ligne); border-radius: 14px; overflow: hidden; background: var(--bleu-nuit); display: flex; flex-direction: column; }
+.presse-fichier > img { width: 100%; aspect-ratio: 16 / 9; object-fit: contain; background: #000; }
+.presse-fond { aspect-ratio: 16 / 9; display: flex; align-items: center; justify-content: center; padding: 24px; }
+.presse-fond img { max-height: 100%; width: auto; }
+.presse-fond.sombre { background: var(--nuit); }
+.presse-fond.clair { background: #F2F3F5; }
+.presse-fichier figcaption { padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 4px; }
+.presse-fichier figcaption strong { color: var(--blanc); font-weight: 600; }
+.presse-fichier figcaption span { color: var(--argent); font-size: 14px; }
+.presse-fichier figcaption > a { margin-top: 6px; font-weight: 600; }
+.presse-liens { display: flex; flex-wrap: wrap; gap: 8px 20px; }
+.presse-fichier .presse-liens { margin-top: 6px; }
+.presse-fichier .presse-liens a { font-weight: 600; font-size: 16px; }
+.presse-video { margin-top: 20px; }
+.jeu-notes h2 { margin-top: 0; }
+@media (max-width: 720px) {
+  .presse-fiche { grid-template-columns: 1fr; }
+  .presse-fiche dt { flex-basis: 8em; }
+  .presse-intro { margin-top: -16px; }
+}
+#descriptions .surtitre + h2 { margin-top: 0; }
