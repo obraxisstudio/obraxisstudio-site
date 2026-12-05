@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://obraxisstudio.com/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://obraxisstudio.com/"/>
@@ -29,5 +29,19 @@
     <loc>https://obraxisstudio.com/en/privacy/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://obraxisstudio.com/confidentialite/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://obraxisstudio.com/en/privacy/"/>
+  </url>
+  <url>
+    <loc>https://obraxisstudio.com/le-signal/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://obraxisstudio.com/le-signal/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://obraxisstudio.com/en/le-signal/"/>
+    <image:image><image:loc>https://obraxisstudio.com/img/le-signal/partage.jpg</image:loc></image:image>
+    <image:image><image:loc>https://obraxisstudio.com/img/le-signal/station.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://obraxisstudio.com/en/le-signal/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://obraxisstudio.com/le-signal/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://obraxisstudio.com/en/le-signal/"/>
+    <image:image><image:loc>https://obraxisstudio.com/img/le-signal/partage.jpg</image:loc></image:image>
+    <image:image><image:loc>https://obraxisstudio.com/img/le-signal/station.jpg</image:loc></image:image>
   </url>
 </urlset>
