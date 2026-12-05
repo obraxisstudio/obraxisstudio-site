@@ -326,7 +326,7 @@ button.bouton { cursor: pointer; line-height: inherit; margin: 0; }
 .jeu-phrase { font-family: var(--titre); font-weight: 300; font-size: clamp(20px, 3vw, 26px); line-height: 1.4; color: var(--blanc) !important; border-left: 2px solid var(--lueur); padding-left: 18px; margin: 32px 0; }
 #histoire h2 { text-transform: none; letter-spacing: 0.04em; }
 #histoire h2 { margin-bottom: 28px; }
-.jeu-points { display: grid; grid-template-columns: 1.1fr 1fr; gap: 56px; align-items: center; }
+.jeu-points { display: grid; grid-template-columns: 1.1fr 1fr; gap: 56px; align-items: start; }
 .jeu-liste { list-style: none; padding: 0; margin: 0; }
 .jeu-liste li { position: relative; padding: 12px 0 12px 24px; border-top: 1px solid var(--ligne); color: #D4D7DD; font-size: 16px; }
 .jeu-liste li::before { content: ""; position: absolute; left: 4px; top: 23px; width: 7px; height: 7px; border-radius: 50%; background: var(--lueur); }
@@ -378,3 +378,8 @@ button.bouton { cursor: pointer; line-height: inherit; margin: 0; }
   .presse-intro { margin-top: -16px; }
 }
 #descriptions .surtitre + h2 { margin-top: 0; }
+/* Alignements demandés par le créateur (chantier 62) : texte de consentement aussi large que le formulaire */
+.contact .formulaire .avis { max-width: none; }
+/* Accueil : la carte Le Signal ne déborde plus (image avec lien) ; texte centré dans la partie bleue (chantier 62) */
+.projet > .image, .projet > .corps { min-width: 0; }
+.projet .image { overflow: hidden; width: 100%; }
