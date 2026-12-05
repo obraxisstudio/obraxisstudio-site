@@ -1,0 +1,122 @@
+/* Bandeau « Exemple — entreprise fictive » (Obraxis Studio) */
+.exemple-bandeau{background:#111;color:#fff;font:600 .875rem/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;text-align:center;padding:.6rem 1rem;position:relative;z-index:50}
+.exemple-bandeau p{margin:0}
+.exemple-bandeau .eb-titre{display:inline-block;background:#ffd84d;color:#111;border-radius:3px;padding:.05rem .45rem;margin:0 .35rem .15rem 0;letter-spacing:.02em}
+.exemple-bandeau a{color:#fff;text-decoration:underline;text-underline-offset:2px}
+.exemple-bandeau a:hover{text-decoration-thickness:2px}
+.exemple-bandeau a:focus-visible{outline:2px solid #ffd84d;outline-offset:2px}
+
+@font-face{font-family:"Cormorant Garamond";src:url("../polices/cormorant-garamond-latin.woff2") format("woff2");font-weight:400 700;font-display:swap}
+@font-face{font-family:"Mulish";src:url("../polices/mulish-latin.woff2") format("woff2");font-weight:400 700;font-display:swap}
+:root{--ivoire:#F8F4F0;--ivoire2:#F0E8E2;--encre:#1F1A1C;--gris:#56494E;--prune:#6E2F45;--prune-f:#561F33;--rose:#E9D3CF;--laiton:#7A552E;--ligne:#E2D6CF}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ivoire);color:var(--encre);font:1rem/1.7 "Mulish",system-ui,sans-serif}
+img,svg{max-width:100%;height:auto;display:block}
+a{color:var(--prune)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--prune);outline-offset:3px}
+.saut{position:absolute;left:-999px;top:0;background:var(--encre);color:#fff;padding:.6rem 1rem;z-index:99}
+.saut:focus{left:1rem;top:1rem}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.08;margin:0 0 .5em;letter-spacing:-.005em}
+h1{font-size:clamp(2.6rem,6.5vw,4.6rem);font-weight:500}
+h2{font-size:clamp(2rem,4.5vw,3rem);font-weight:500}
+h3,.h3{font-size:1.55rem}
+p{margin:0 0 1em}
+.cont{max-width:1140px;margin:0 auto;padding:0 1.4rem}
+.fin{font-size:.78rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--laiton);margin-bottom:1rem;display:block}
+/* en-tête */
+.entete .cont{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.8rem 2rem;padding-top:1.1rem;padding-bottom:1.1rem}
+.logo{display:flex;align-items:center;gap:.7rem;text-decoration:none;color:var(--encre)}
+.logo span{font:600 1.65rem/1 "Cormorant Garamond",Georgia,serif;letter-spacing:.28em;text-transform:uppercase}
+.nav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.3rem 1.4rem;align-items:center}
+.nav a{color:var(--encre);text-decoration:none;font-size:.85rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:.35rem 0;border-bottom:1px solid transparent}
+.nav a:hover{border-color:var(--encre)}
+.nav a[aria-current=page]{border-color:var(--prune);color:var(--prune)}
+.nav a.rdv{background:var(--prune);color:#fff;padding:.6rem 1.1rem;border-radius:99px;border:0}
+.nav a.rdv:hover{background:var(--prune-f)}
+/* héros */
+.heros .cont{display:grid;gap:2.5rem;align-items:center;padding-top:2rem;padding-bottom:4rem}
+@media (min-width:880px){.heros .cont{grid-template-columns:1.15fr .85fr;padding-top:3.5rem}}
+.heros p.intro{font-size:1.15rem;color:var(--gris);max-width:32rem}
+.boutons{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.8rem}
+.btn{display:inline-block;padding:.9rem 1.6rem;border-radius:99px;font:700 .85rem/1.2 "Mulish",sans-serif;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;border:1.5px solid var(--encre);cursor:pointer}
+.btn-plein{background:var(--encre);color:var(--ivoire)}
+.btn-plein:hover{background:var(--prune);border-color:var(--prune)}
+.btn-vide{color:var(--encre);background:transparent}
+.btn-vide:hover{background:var(--ivoire2)}
+section,.bloc{padding:4.5rem 0}
+.bande{background:var(--ivoire2)}
+.sombre{background:var(--encre);color:#EDE4DF}
+.sombre h2,.sombre h3{color:#fff}
+.sombre .fin{color:#D9B07F}
+.sombre a{color:#F2D9D3}
+.sombre a:focus-visible{outline-color:#F2D9D3}
+.trois{display:grid;gap:2rem;margin-top:2.5rem}
+@media (min-width:780px){.trois{grid-template-columns:repeat(3,1fr)}}
+.trois .num{font:500 3rem/1 "Cormorant Garamond",serif;color:var(--laiton)}
+.sombre .trois .num{color:#D9B07F}
+.chapeau{font-size:1.1rem;color:var(--gris);max-width:40rem}
+.sombre .chapeau{color:#D6C9C3}
+/* tarifs */
+.tarifs{display:grid;gap:2.5rem 4rem;margin-top:2.5rem}
+@media (min-width:820px){.tarifs{grid-template-columns:1fr 1fr}}
+.tarifs ul{list-style:none;padding:0;margin:0}
+.tarifs li{display:flex;justify-content:space-between;gap:1rem;padding:.8rem 0;border-bottom:1px solid var(--ligne)}
+.tarifs li span:last-child{font-weight:700;white-space:nowrap}
+.tarifs small{display:block;color:var(--gris)}
+.note{font-size:.9rem;color:var(--gris);margin-top:2rem}
+/* équipe */
+.equipe{display:grid;gap:2.5rem;margin-top:2.5rem}
+@media (min-width:780px){.equipe{grid-template-columns:repeat(3,1fr)}}
+.equipe img{width:72%;margin-bottom:1.2rem}
+.equipe p.role{font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;font-weight:700;color:var(--laiton)}
+/* contact */
+.deux{display:grid;gap:3rem}
+@media (min-width:860px){.deux{grid-template-columns:1.1fr .9fr}}
+form{display:grid;gap:1.1rem}
+label{display:block;font-weight:700;font-size:.9rem;margin-bottom:.3rem}
+input,select,textarea{width:100%;font:inherit;padding:.75rem .9rem;border:1px solid #8E7F84;border-radius:8px;background:#fff;color:var(--encre)}
+textarea{min-height:7rem;resize:vertical}
+.case{display:flex;gap:.6rem;align-items:flex-start;font-weight:400}
+.case input{width:1.15rem;height:1.15rem;margin-top:.3rem;flex:none}
+.aide{font-size:.88rem;color:var(--gris)}
+.demo-msg{font-weight:700;color:var(--prune);min-height:1.5em}
+.boite{background:#fff;border:1px solid var(--ligne);border-radius:18px;padding:1.8rem}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:.5rem 0;border-bottom:1px solid var(--ligne);font-weight:400}
+th{font-weight:700}
+caption{text-align:left;font:600 1.5rem/1.2 "Cormorant Garamond",serif;padding-bottom:.5rem}
+.titre-page{padding:3rem 0 1rem}
+.titre-page p{font-size:1.15rem;color:var(--gris);max-width:40rem}
+/* pied */
+.pied{background:var(--encre);color:#D6C9C3;padding:3.5rem 0 2rem}
+.pied .cont{display:grid;gap:2rem}
+@media (min-width:800px){.pied .cont{grid-template-columns:1.3fr 1fr 1fr}}
+.pied h2{font-size:1.4rem;color:#fff}
+.pied a{color:#F2D9D3}
+.pied a:focus-visible{outline-color:#F2D9D3}
+.pied p{margin:0 0 .4rem}
+.pied .bas{grid-column:1/-1;border-top:1px solid #3A3235;padding-top:1.2rem;font-size:.88rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem}
+.pied .marque{display:flex;align-items:center;gap:.6rem;margin-bottom:.8rem}
+.pied .marque span{font:600 1.4rem/1 "Cormorant Garamond",serif;letter-spacing:.28em;text-transform:uppercase;color:#fff}
+/* guide d'identité */
+.planche{display:grid;gap:1.4rem;margin-top:2rem}
+@media (min-width:780px){.planche{grid-template-columns:repeat(3,1fr)}}
+.planche .tuile{border-radius:18px;min-height:210px;display:grid;place-items:center;padding:1.5rem;border:1px solid var(--ligne)}
+.tuile .lockup{display:flex;align-items:center;gap:.8rem}
+.tuile .lockup span{font:600 1.9rem/1 "Cormorant Garamond",serif;letter-spacing:.28em;text-transform:uppercase}
+.legende{font-size:.9rem;color:var(--gris);margin-top:.5rem}
+.couleurs{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));margin-top:2rem}
+.pastille{border-radius:14px;overflow:hidden;border:1px solid var(--ligne);background:#fff}
+.pastille div{height:110px}
+.pastille p{padding:.7rem .9rem;margin:0;font-size:.9rem}
+.pastille strong{display:block}
+.typo{display:grid;gap:1.5rem;margin-top:2rem}
+@media (min-width:780px){.typo{grid-template-columns:1fr 1fr}}
+.typo .boite p.grand{font:500 3.2rem/1 "Cormorant Garamond",serif;margin:.4rem 0}
+.typo .boite p.moyen{font:400 1.25rem/1.5 "Mulish",sans-serif;margin:.4rem 0}
+.reseau{display:grid;gap:1.4rem;margin-top:2rem}
+@media (min-width:780px){.reseau{grid-template-columns:repeat(3,1fr)}}
+.publication{aspect-ratio:1;border-radius:14px;padding:1.6rem;display:flex;flex-direction:column;justify-content:space-between}
+.publication p.gros{font:500 2rem/1.05 "Cormorant Garamond",serif;margin:0}
+.publication p.petit{font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;font-weight:700;margin:0}
+.liste-livre{columns:2 16rem;padding-left:1.2rem}

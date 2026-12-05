@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 440" role="img" aria-labelledby="t">
+<title id="t">Illustration : une miche de pain au levain, un croissant et un café fumant</title>
+<defs>
+<linearGradient id="pain" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D99A55"/><stop offset="1" stop-color="#A9642B"/></linearGradient>
+<linearGradient id="crois" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E9AE5E"/><stop offset="1" stop-color="#B8702F"/></linearGradient>
+<linearGradient id="tasse" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F4EDE3"/><stop offset="1" stop-color="#DCCFBE"/></linearGradient>
+</defs>
+<circle cx="270" cy="230" r="200" fill="#F1DFC6"/>
+<circle cx="270" cy="230" r="200" fill="none" stroke="#E3C9A4" stroke-width="2" stroke-dasharray="2 10"/>
+<!-- planche -->
+<rect x="70" y="318" width="390" height="34" rx="17" fill="#8A5A36"/>
+<rect x="70" y="318" width="390" height="10" rx="5" fill="#A7734B"/>
+<g transform="translate(205 312) scale(.9) translate(-220 -312)">
+<!-- miche -->
+<ellipse cx="215" cy="322" rx="130" ry="14" fill="#6E4527" opacity=".35"/>
+<path d="M95 312c0-78 55-128 125-128s125 50 125 128z" fill="url(#pain)"/>
+<path d="M95 312c0-78 55-128 125-128s125 50 125 128" fill="none" stroke="#8B4F20" stroke-width="3"/>
+<path d="M150 232c30-14 62-18 92-12" stroke="#F3CF97" stroke-width="9" stroke-linecap="round" fill="none"/>
+<path d="M135 268c38-16 82-20 122-12" stroke="#F3CF97" stroke-width="9" stroke-linecap="round" fill="none"/>
+<path d="M160 298c34-10 70-12 104-6" stroke="#F3CF97" stroke-width="8" stroke-linecap="round" fill="none"/>
+<g fill="#FFF3DC" opacity=".8"><circle cx="190" cy="212" r="2.5"/><circle cx="240" cy="250" r="2"/><circle cx="285" cy="226" r="2.5"/><circle cx="270" cy="286" r="2"/><circle cx="130" cy="290" r="2"/></g>
+</g>
+<!-- tasse -->
+<ellipse cx="392" cy="318" rx="64" ry="11" fill="#6E4527" opacity=".35"/>
+<ellipse cx="392" cy="312" rx="66" ry="12" fill="#EFE5D8" stroke="#C9B8A2" stroke-width="2"/>
+<path d="M345 236h94v40c0 24-20 38-47 38s-47-14-47-38z" fill="url(#tasse)" stroke="#C9B8A2" stroke-width="2"/>
+<path d="M439 248c26-4 30 32 2 34" fill="none" stroke="#DCCFBE" stroke-width="9" stroke-linecap="round"/>
+<ellipse cx="392" cy="237" rx="47" ry="8" fill="#5B3418"/>
+<ellipse cx="386" cy="235" rx="18" ry="3" fill="#C98A4B" opacity=".7"/>
+<g fill="none" stroke="#B9A48A" stroke-width="5" stroke-linecap="round" opacity=".75">
+<path d="M375 214c-10-12 8-20-2-34"/><path d="M398 210c-10-14 10-22 0-40"/><path d="M420 216c-8-10 6-16-2-28"/></g>
+<!-- croissant (devant la miche) -->
+<ellipse cx="150" cy="330" rx="78" ry="9" fill="#6E4527" opacity=".35"/>
+<g transform="translate(150 300)" stroke="#9A5A22" stroke-width="2.5" fill="url(#crois)">
+<ellipse cx="-62" cy="16" rx="17" ry="11" transform="rotate(-40 -62 16)"/>
+<ellipse cx="62" cy="16" rx="17" ry="11" transform="rotate(40 62 16)"/>
+<ellipse cx="-38" cy="2" rx="22" ry="17" transform="rotate(-22 -38 2)"/>
+<ellipse cx="38" cy="2" rx="22" ry="17" transform="rotate(22 38 2)"/>
+<ellipse cx="0" cy="-6" rx="28" ry="23"/>
+<path d="M-12 -24c6 10 6 26 0 36M12 -24c-6 10-6 26 0 36" fill="none" stroke-linecap="round" opacity=".6"/>
+</g>
+<!-- brins de blé -->
+<g stroke="#B5803F" stroke-width="3" stroke-linecap="round" fill="#D9A55C">
+<path d="M80 150l40 60" fill="none"/>
+<ellipse cx="88" cy="160" rx="5" ry="10" transform="rotate(-34 88 160)"/><ellipse cx="98" cy="175" rx="5" ry="10" transform="rotate(-34 98 175)"/>
+<ellipse cx="108" cy="190" rx="5" ry="10" transform="rotate(-34 108 190)"/><ellipse cx="80" cy="171" rx="5" ry="10" transform="rotate(-80 80 171)"/>
+<ellipse cx="91" cy="186" rx="5" ry="10" transform="rotate(-80 91 186)"/>
+</g>
+</svg>

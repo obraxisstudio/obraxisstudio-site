@@ -313,3 +313,5 @@ button.bouton { cursor: pointer; line-height: inherit; margin: 0; }
 .h1-texte { font-family: var(--titre); font-weight: 300; text-transform: uppercase; letter-spacing: 0.12em; font-size: clamp(28px, 5vw, 42px); line-height: 1.2; margin: 0 0 12px; }
 .creation .statut::before { content: ""; display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--lueur); margin-right: 10px; vertical-align: 2px; }
 .forfait .etiquette, .creation .etiquette { align-self: flex-start; }
+.projet .liens { display: flex; flex-wrap: wrap; gap: 12px; }
+.projet.exemples .image { height: auto; align-self: center; }

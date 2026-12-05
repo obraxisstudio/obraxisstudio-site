@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Book — Ciselia (fictional sample)</title>
+<meta name="description" content="Sample brand identity and website for a fictional hair salon, made by Obraxis Studio (Complete package).">
+<meta name="theme-color" content="#F8F4F0">
+<link rel="icon" href="../img/icone.svg" type="image/svg+xml">
+<link rel="preload" href="../../polices/cormorant-garamond-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../polices/mulish-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<a class="saut" href="#contenu">Skip to content</a>
+<div class="exemple-bandeau" role="note"><p><span class="eb-titre">Exemple — entreprise fictive / Sample — fictional business</span> Demo site for Obraxis Studio's <strong>Complete</strong> package. <a href="https://obraxisstudio.com/en/services/">See the packages</a></p></div>
+<header class="entete"><div class="cont">
+<a class="logo" href="./"><svg viewBox="0 0 64 64" width="44" height="44" aria-hidden="true"><path d="M45.5 17.5A20 20 0 1 0 45.5 46.5" fill="none" stroke="#6E2F45" stroke-width="3.2" stroke-linecap="round"/><path d="M19 49L49 13" stroke="#B08354" stroke-width="1.6" stroke-linecap="round"/><circle cx="49" cy="13" r="2.6" fill="#B08354"/></svg><span>Ciselia</span></a>
+<nav class="nav" aria-label="Main menu"><ul><li><a href="./">Home</a></li><li><a href="services.html">Services & prices</a></li><li><a href="equipe.html">Our team</a></li><li><a href="rendez-vous.html" class="rdv" aria-current="page">Book</a></li><li><a href="../rendez-vous.html" lang="fr" aria-label="Version française">FR</a></li></ul></nav>
+</div></header>
+<main id="contenu">
+<div class="titre-page"><div class="cont"><span class="fin">Book</span><h1>Book your moment</h1><p>Call us at <a href="tel:+14505550163">450-555-0163</a> or send a request: we confirm the time by email the same day.</p></div></div><div class="bloc"><div class="cont deux"><div><form class="demo" method="post" action="#" novalidate>
+<div><label for="nom">Your name</label><input id="nom" name="nom" autocomplete="name" required></div>
+<div><label for="courriel">Email</label><input id="courriel" name="courriel" type="email" autocomplete="email" required></div>
+<div><label for="tel">Phone</label><input id="tel" name="tel" type="tel" autocomplete="tel"></div>
+<div><label for="service">Service</label><select id="service" name="service"><option>Cut and style</option><option>Colour or balayage</option><option>Treatment</option><option>Evening style</option></select></div>
+<div><label for="moment">Preferred time</label><select id="moment" name="moment"><option>Morning</option><option>Afternoon</option><option>Evening (Thursday or Friday)</option></select></div>
+<div><label for="msg">Message (optional)</label><textarea id="msg" name="msg"></textarea></div>
+<div><label class="case"><input type="checkbox" name="accord" required> I agree that Ciselia may use this information to book my appointment.</label></div>
+<div><button class="btn btn-plein" type="submit">Send my request</button></div>
+<p class="demo-msg" role="status"></p>
+<p class="aide">Demo form: nothing is sent. On a real site, the request goes to the salon's inbox, with a privacy policy (Quebec's Law 25).</p>
+</form></div><div class="boite"><table><caption>Opening hours</caption><tbody><tr><th scope="row">Sunday and Monday</th><td>Closed</td></tr><tr><th scope="row">Tuesday and Wednesday</th><td>9 a.m. to 5 p.m.</td></tr><tr><th scope="row">Thursday and Friday</th><td>9 a.m. to 8 p.m.</td></tr><tr><th scope="row">Saturday</th><td>9 a.m. to 3 p.m.</td></tr></tbody></table><p style="margin-top:1.2rem">123 Principale Street, Unit 2<br>Saint-Exemple, Quebec<br>Parking at the back.</p></div></div></div>
+</main>
+<footer class="pied"><div class="cont">
+<div><p class="marque"><svg viewBox="0 0 64 64" width="36" height="36" aria-hidden="true"><path d="M45.5 17.5A20 20 0 1 0 45.5 46.5" fill="none" stroke="#F8F4F0" stroke-width="3.2" stroke-linecap="round"/><path d="M19 49L49 13" stroke="#D9B07F" stroke-width="1.6" stroke-linecap="round"/><circle cx="49" cy="13" r="2.6" fill="#D9B07F"/></svg><span>Ciselia</span></p><p>Hair salon in Saint-Exemple. Cuts, colour and treatments, by appointment.</p>
+<p><a href="tel:+14505550163">450-555-0163</a><br><a href="mailto:rdv@ciselia.example">rdv@ciselia.example</a></p></div>
+<div><h2>Find us</h2><p>123 Principale Street, Unit 2<br>Saint-Exemple, Quebec</p></div>
+<div><h2>Hours</h2><p>Tuesday and Wednesday: 9 a.m. to 5 p.m.<br>Thursday and Friday: 9 a.m. to 8 p.m.<br>Saturday: 9 a.m. to 3 p.m.</p></div>
+<div class="bas"><p>© 2026 Ciselia — fictional business.</p><p>Sample website and identity by Obraxis Studio. <a href="identite.html">See the brand identity delivered</a></p></div>
+</div></footer>
+<script>
+(function(){var f=document.querySelector("form.demo");if(!f)return;f.addEventListener("submit",function(e){e.preventDefault();var m=f.querySelector(".demo-msg");if(m){m.textContent="Demo form: nothing was sent (fictional business).";}});})();
+</script>
+</body>
+</html>
