@@ -1,0 +1,5 @@
+/* Démo en ligne seulement (pas dans le gabarit vendu) */
+.demo-band { background: #20262a; color: #fff; font-size: .9rem; line-height: 1.4; }
+.demo-band p { max-width: 1200px; margin: 0 auto; padding: .45rem 1.25rem; }
+.demo-band a { color: #fff; text-decoration: underline; text-underline-offset: 2px; }
+.demo-band a:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
