@@ -1,10 +1,13 @@
-PHOTO CREDITS / CRÉDITS DES PHOTOS - Pimpelle 1.0
+PHOTO CREDITS / CRÉDITS DES PHOTOS - Pimpelle 1.0.1
 
 All photos: Creative Commons CC0 1.0 (public domain dedication), as shown on
 the page of each photo. They can be used, changed and shared, even in
 something that is sold. No credit is required: we name the authors to thank
 them. The authors, the people and the places shown are not linked to this
 template and do not endorse it.
+Some photos were first published on Unsplash before June 2017 or on Pixabay
+before January 2019, when those sites used CC0; Wikimedia Commons keeps them
+with their date and the licence check (archive or reviewer).
 Licence checked on the page of each photo on 2026-12-12.
 
 Toutes les photos : Creative Commons CC0 1.0 (versées au domaine public),
@@ -12,26 +15,31 @@ comme l'indique la page de chaque photo. On peut les utiliser, les changer et
 les partager, même dans un produit vendu. Aucun crédit n'est demandé : on
 nomme les auteurs pour les remercier. Les auteurs, les personnes et les lieux
 montrés ne sont pas liés à ce gabarit et ne l'appuient pas.
+Certaines photos ont d'abord paru sur Unsplash avant juin 2017 ou sur
+Pixabay avant janvier 2019, quand ces sites utilisaient CC0 ; Wikimedia
+Commons les garde avec leur date et la vérification de la licence (archive
+ou relecteur).
 Licence vérifiée sur la page de chaque photo le 2026-12-12.
 
 https://creativecommons.org/publicdomain/zero/1.0/
 
 All photos were cropped, resized, compressed and given the same light colour
-correction; two (deep, floor) were made less saturated. One was cropped to
-leave out a toaster (kitchen). Artworks and frames (living, office, stairs)
-and the words on a washing machine (laundry) were blurred. "before" and
-"after" are two different kitchens.
+correction; one (deep) was made less saturated. Two were cropped to leave out
+a toaster (kitchen) and an artwork (contact). Artworks and frames (living,
+stairs) and the brand names on a washer and a dryer (laundry) were blurred.
+"before" and "after" are two different kitchens.
 /
 Toutes ont été recadrées, réduites, compressées et ont reçu la même légère
-retouche de couleur ; deux (deep, floor) ont des couleurs adoucies. Une a été
-recadrée pour laisser de côté un grille-pain (kitchen). Des tableaux et des
-cadres (living, office, stairs) et les mots d'une laveuse (laundry) ont été
-floutés. « before » et « after » sont deux cuisines différentes.
+retouche de couleur ; une (deep) a des couleurs adoucies. Deux ont été
+recadrées pour laisser de côté un grille-pain (kitchen) et un tableau
+(contact). Des tableaux et des cadres (living, stairs) et les marques d'une
+laveuse et d'une sécheuse (laundry) ont été floutés. « before » et « after »
+sont deux cuisines différentes.
 
 hero, share
   Author / Auteur : NeONBRAND
-  Source : https://stocksnap.io/photo/house-interior-APBDJIC32G
-  Site, date : StockSnap
+  Source : https://commons.wikimedia.org/wiki/File:Blue_white_kitchen_interior_(Unsplash).jpg
+  Site, date : Wikimedia Commons (CC0) ; Unsplash, 2017-05-22
 
 before
   Author / Auteur : Historyofspiders
@@ -44,9 +52,9 @@ after
   Site, date : StockSnap
 
 regular
-  Author / Auteur : Hency Xu
-  Source : https://isorepublic.com/photo/sofa-in-room/
-  Site, date : ISO Republic, 2018-08-30
+  Author / Auteur : Jarosław Ceborski
+  Source : https://commons.wikimedia.org/wiki/File:Living_room_(Unsplash).jpg
+  Site, date : Wikimedia Commons (CC0) ; Unsplash, 2017-05-03
 
 deep
   Author / Auteur : Digitura
@@ -59,14 +67,14 @@ move
   Site, date : StockSnap
 
 office
-  Author / Auteur : Erika Wittlieb
-  Source : https://isorepublic.com/photo/home-office/
-  Site, date : ISO Republic, 2014-09-24
+  Author / Auteur : Roman Bozhko
+  Source : https://commons.wikimedia.org/wiki/File:Clean_minimalist_office_(Unsplash).jpg
+  Site, date : Wikimedia Commons (CC0) ; Unsplash, 2017-05-04
 
 windows
   Author / Auteur : Breather
-  Source : https://stocksnap.io/photo/white-room-I44D5U50DP
-  Site, date : StockSnap
+  Source : https://commons.wikimedia.org/wiki/File:Minimalist_meeting_room_(Unsplash).jpg
+  Site, date : Wikimedia Commons (CC0) ; Unsplash, 2016-11-29
 
 rental
   Author / Auteur : World Travel Adventures
@@ -75,8 +83,8 @@ rental
 
 dust
   Author / Auteur : Jason Briscoe
-  Source : https://stocksnap.io/photo/interior-design-OIVWGYI0H5
-  Site, date : StockSnap
+  Source : https://commons.wikimedia.org/wiki/File:Do_Design,_Madrid,_Spain_(Unsplash_w2uvoJo_woE).jpg
+  Site, date : Wikimedia Commons (CC0) ; Unsplash, 2016-10-31
 
 kitchen
   Author / Auteur : Matt Bango
@@ -84,14 +92,14 @@ kitchen
   Site, date : StockSnap
 
 bath
-  Author / Auteur : Erika Wittlieb
-  Source : https://isorepublic.com/photo/bathroom-bathtub/
-  Site, date : ISO Republic, 2017-01-24
+  Author / Auteur : congerdesign
+  Source : https://commons.wikimedia.org/wiki/File:Pexels-pixabay-433624.jpg
+  Site, date : Wikimedia Commons (CC0) ; Pixabay, 2017-03-24
 
 floor
-  Author / Auteur : Michal Jarmoluk
-  Source : https://stocksnap.io/photo/mop-sweeping-J4C1WJDMMU
-  Site, date : StockSnap
+  Author / Auteur : Philipp Berndt
+  Source : https://commons.wikimedia.org/wiki/File:Door_in_a_white_room_(Unsplash).jpg
+  Site, date : Wikimedia Commons (CC0) ; Unsplash, 2016-12-09
 
 living
   Author / Auteur : Kristin Hardwick
@@ -109,9 +117,9 @@ entry
   Site, date : StockSnap
 
 laundry
-  Author / Auteur : Steve Buissinne
-  Source : https://isorepublic.com/photo/washing-machine-2/
-  Site, date : ISO Republic, 2017-03-11
+  Author / Auteur : Erika Wittlieb
+  Source : https://commons.wikimedia.org/wiki/File:Pracka_a_susicka.jpg
+  Site, date : Wikimedia Commons (CC0) ; Pixabay, 2015-08-22
 
 dining
   Author / Auteur : Kristin Hardwick
@@ -124,16 +132,16 @@ stairs
   Site, date : StockSnap
 
 about
-  Author / Auteur : Steve Buissinne
-  Source : https://isorepublic.com/photo/clean-mop/
-  Site, date : ISO Republic, 2015-09-11
+  Author / Auteur : Brooke Lark
+  Source : https://commons.wikimedia.org/wiki/File:The_Studio_Is_Clean_(Unsplash).jpg
+  Site, date : Wikimedia Commons (CC0) ; Unsplash, 2017-01-17
 
 tools
-  Author / Auteur : Andreas Lischka
-  Source : https://isorepublic.com/photo/cleaning-brush/
-  Site, date : ISO Republic, 2014-09-02
+  Author / Auteur : Robert Fotograf
+  Source : https://commons.wikimedia.org/wiki/File:Sponge-for-washing-1212612.jpg
+  Site, date : Wikimedia Commons (CC0) ; Pixabay, 2015-07-22
 
 contact
-  Author / Auteur : Leeroy
-  Source : https://stocksnap.io/photo/spa-white-811926DC8B
-  Site, date : StockSnap
+  Author / Auteur : Breather
+  Source : https://commons.wikimedia.org/wiki/File:White_room_decoration_(Unsplash).jpg
+  Site, date : Wikimedia Commons (CC0) ; Unsplash, 2017-01-24
