@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Le Signal — a horror game in development | Obraxis Studio</title>
-<meta name="description" content="Le Signal: a psychological horror game. January 1998, overnight at a small Quebec radio station. The living call on line 1. On line 2, the dead call. Sign up to be notified at launch.">
+<meta name="description" content="Le Signal, a psychological horror game: January 1998, overnight at a small Quebec radio station. On line 2, the dead call. Get notified at launch.">
 <link rel="canonical" href="https://obraxisstudio.com/en/le-signal/">
 <link rel="alternate" hreflang="fr" href="https://obraxisstudio.com/le-signal/">
 <link rel="alternate" hreflang="en" href="https://obraxisstudio.com/en/le-signal/">
@@ -38,10 +38,11 @@
 
 <header class="entete">
   <div class="conteneur">
-    <a class="marque" href="/" aria-label="Obraxis Studio — home"><img src="/assets/symbole-blanc.svg" alt="" width="34" height="34"></a>
+    <a class="marque" href="/en/" aria-label="Obraxis Studio — home"><img src="/assets/symbole-blanc.svg" alt="" width="34" height="34"></a>
     <nav class="nav" aria-label="Main menu">
-      <a class="cache-tel" href="/en/#projets">Projects</a>
+      <a href="/en/#projects">Projects</a>
       <a href="/en/services/">Services</a>
+      <a class="cache-tel" href="/en/#about">About</a>
       <a href="/en/#contact">Contact</a>
       <a class="langue" href="/le-signal/" hreflang="fr" lang="fr" aria-label="Version française">FR</a>
     </nav>
@@ -55,7 +56,7 @@
       <h1>Le Signal</h1>
       <p>January 1998. Alone at night in a small Quebec radio station, you fill in for a host who vanished. The living call on line&nbsp;1. Line&nbsp;2 was disconnected in 1991. The dead call on it anyway.</p>
       <p class="jeu-statut">In development · PC (Windows) · French only</p>
-      <div class="actions"><a class="bouton" href="#avertir">Notify me at launch</a><a class="bouton discret" href="#video">Watch the video</a></div>
+      <div class="actions"><a class="bouton" href="#avertir">Notify me at launch</a><a class="bouton discret" href="#video">Watch the studio video</a></div>
     </div>
   </div>
 
@@ -88,9 +89,17 @@
           <li><strong>Horror you hear</strong>: static, a breathing phone line, something behind a door. Play at night, lights off, with headphones.</li>
         </ul>
       </div>
-      <figure class="jeu-image">
-        <img src="/img/le-signal/antenne.jpg" alt="The antenna tower and its fenced shack in the woods, at night" width="1438" height="810" loading="lazy">
-      </figure>
+      <div class="jeu-captures" style="display:grid;gap:16px">
+        <figure class="jeu-image">
+          <img src="/img/le-signal/capture-console-640.jpg" srcset="/img/le-signal/capture-console-640.jpg 640w, /img/le-signal/capture-console.jpg 1280w" sizes="(max-width: 820px) 100vw, 520px" alt="Game screenshot: the radio studio console at night, with its clock and buttons" width="1280" height="720" loading="lazy">
+        </figure>
+        <figure class="jeu-image">
+          <img src="/img/le-signal/capture-corridor-640.jpg" srcset="/img/le-signal/capture-corridor-640.jpg 640w, /img/le-signal/capture-corridor.jpg 1280w" sizes="(max-width: 820px) 100vw, 520px" alt="Game screenshot: the station's long hallway under fluorescent light" width="1280" height="720" loading="lazy">
+        </figure>
+        <figure class="jeu-image">
+          <img src="/img/le-signal/capture-perron-640.jpg" srcset="/img/le-signal/capture-perron-640.jpg 640w, /img/le-signal/capture-perron.jpg 1280w" sizes="(max-width: 820px) 100vw, 520px" alt="Game screenshot: a snowy porch in front of a red door, at night" width="1280" height="720" loading="lazy">
+        </figure>
+      </div>
     </div>
   </section>
 
@@ -160,12 +169,12 @@
 </footer>
 <script>
 (function(){
-var T={envoi:"Sending…",ok:"You're on the list! You'll get an email when Le Signal is released.",err:"Sending failed. Please email us at contact@obraxisstudio.com."};
+var T={envoi:"Sending…",ok:"You're on the list! You'll get an email when Le Signal is released.",err:'Sending failed. The list may be full this month: please email us at <a href="mailto:contact@obraxisstudio.com?subject=Le%20Signal%20%E2%80%94%20notify%20me%20at%20launch" style="text-decoration:underline">contact@obraxisstudio.com</a> and we\'ll add you ourselves.'};
 var f=document.getElementById("formulaire"),r=document.getElementById("repli"),m=document.getElementById("f-msg");
 // The form shows only if data-adresse holds the Formspree address; otherwise the email link stays visible.
 var u=f&&f.getAttribute("data-adresse");
 if(u&&window.fetch&&window.FormData){f.action=u;f.hidden=false;if(r)r.hidden=true;f.addEventListener("submit",function(e){e.preventDefault();var b=f.querySelector("button[type=submit]");b.disabled=true;m.textContent=T.envoi;
-fetch(f.action,{method:"POST",body:new FormData(f),headers:{Accept:"application/json"}}).then(function(x){if(x.ok){f.reset();m.textContent=T.ok}else{m.textContent=T.err}}).catch(function(){m.textContent=T.err}).then(function(){b.disabled=false})})}
+fetch(f.action,{method:"POST",body:new FormData(f),headers:{Accept:"application/json"}}).then(function(x){if(x.ok){f.reset();m.textContent=T.ok}else{m.innerHTML=T.err}}).catch(function(){m.innerHTML=T.err}).then(function(){b.disabled=false})})}
 })();
 </script>
 </body>
