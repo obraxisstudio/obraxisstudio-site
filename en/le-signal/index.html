@@ -57,6 +57,7 @@
       <p>January 1998. Alone at night in a small Quebec radio station, you fill in for a host who vanished. Line&nbsp;2 shouldn't ring anymore. Someone calls anyway.</p>
       <p class="jeu-statut">In development · PC (Windows) · French only</p>
       <div class="actions"><a class="bouton" href="#avertir">Notify me at launch</a><a class="bouton discret" href="#video">Watch the studio video</a></div>
+      <p class="partage" id="partage" hidden><button type="button" class="partager" id="partager"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M12 3v12M7 8l5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Share the game</button><span class="partage-msg" id="partage-msg" role="status" aria-live="polite"></span></p>
     </div>
   </div>
 
@@ -176,6 +177,19 @@ var f=document.getElementById("formulaire"),r=document.getElementById("repli"),m
 var u=f&&f.getAttribute("data-adresse");
 if(u&&window.fetch&&window.FormData){f.action=u;f.hidden=false;if(r)r.hidden=true;f.addEventListener("submit",function(e){e.preventDefault();var b=f.querySelector("button[type=submit]");b.disabled=true;m.textContent=T.envoi;
 fetch(f.action,{method:"POST",body:new FormData(f),headers:{Accept:"application/json"}}).then(function(x){if(x.ok){f.reset();m.textContent=T.ok}else{m.innerHTML=T.err}}).catch(function(){m.innerHTML=T.err}).then(function(){b.disabled=false})})}
+})();
+</script>
+<script>
+/* Bouton Partager : menu du téléphone, sinon copie du lien. Aucun traceur, aucun script externe. */
+(function(){
+var p=document.getElementById("partage"),b=document.getElementById("partager"),m=document.getElementById("partage-msg");if(!p||!b||!m)return;
+var D={title:"Le Signal — a horror game by Obraxis Studio",text:"January 1998. Overnight at a small Quebec radio station. Line 2 shouldn't ring anymore.",url:"https://obraxisstudio.com/en/le-signal/"},t;
+function dire(x){m.textContent=x;clearTimeout(t);t=setTimeout(function(){m.textContent=""},5000)}
+function vieux(){var a=document.createElement("textarea");a.value=D.url;a.setAttribute("readonly","");a.style.position="fixed";a.style.opacity="0";document.body.appendChild(a);a.select();var r=false;try{r=document.execCommand("copy")}catch(e){}document.body.removeChild(a);return r}
+function copier(){if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(D.url).then(function(){dire("Link copied!")},function(){dire(vieux()?"Link copied!":"Copy this link: "+D.url)})}else{dire(vieux()?"Link copied!":"Copy this link: "+D.url)}}
+var tel=navigator.share&&window.matchMedia&&matchMedia("(pointer: coarse)").matches;
+b.addEventListener("click",function(){if(tel){navigator.share(D).catch(function(e){if(!e||e.name!=="AbortError")copier()})}else{copier()}});
+p.hidden=false;
 })();
 </script>
 </body>

@@ -411,3 +411,11 @@ button.bouton { cursor: pointer; line-height: inherit; margin: 0; }
 /* Accueil : la carte Le Signal ne déborde plus (image avec lien) ; texte centré dans la partie bleue (chantier 62) */
 .projet > .image, .projet > .corps { min-width: 0; }
 .projet .image { overflow: hidden; width: 100%; }
+
+/* Bouton Partager (page Le Signal) : discret, sans réseau social */
+.page-tete .partage { margin: 18px auto 0; display: flex; flex-direction: column; align-items: center; gap: 2px; font-size: 14px; }
+.partage[hidden] { display: none; }
+.partager { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px; background: none; border: 0; border-radius: 999px; color: var(--argent); font-family: var(--texte); font-weight: 500; font-size: 13px; text-transform: uppercase; letter-spacing: 0.14em; cursor: pointer; transition: color .2s ease; }
+.partager:hover { color: var(--lueur); }
+.partager:focus-visible { outline: 2px solid var(--lueur); outline-offset: 2px; }
+.partage-msg { min-height: 1.5em; color: var(--lueur); }
