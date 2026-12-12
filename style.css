@@ -313,6 +313,19 @@ button.bouton { cursor: pointer; line-height: inherit; margin: 0; }
 .h1-texte { font-family: var(--titre); font-weight: 300; text-transform: uppercase; letter-spacing: 0.12em; font-size: clamp(28px, 5vw, 42px); line-height: 1.2; margin: 0 0 12px; }
 .creation .statut::before { content: ""; display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--lueur); margin-right: 10px; vertical-align: 2px; }
 .forfait .etiquette, .creation .etiquette { align-self: flex-start; }
+/* Forfait d'entretien mensuel (chantier 96) */
+.forfait.entretien { margin-top: 24px; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 12px 48px; align-items: start; }
+.forfait.entretien .tete { display: flex; flex-direction: column; }
+.forfait.entretien .tete .bouton { align-self: flex-start; margin-top: 4px; }
+.forfait.entretien ul { margin: 0 0 16px; }
+.forfait.entretien .etiquette { justify-self: start; }
+.forfait.entretien .exclu { color: var(--argent); font-size: 15px; margin: 0; }
+@media (max-width: 960px) {
+  .forfait.entretien { grid-template-columns: 1fr; max-width: 560px; margin-left: auto; margin-right: auto; gap: 0; }
+  .forfait.entretien .tete .bouton { order: 2; align-self: stretch; margin-top: 20px; }
+  .forfait.entretien .tete { display: contents; }
+  .forfait.entretien .details { order: 1; }
+}
 .projet .liens { display: flex; flex-wrap: wrap; gap: 12px; }
 .projet.exemples .image { height: auto; align-self: center; }
 
