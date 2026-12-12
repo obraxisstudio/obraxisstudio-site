@@ -434,6 +434,7 @@ button.bouton { cursor: pointer; line-height: inherit; margin: 0; }
 .achat iframe { display: block; width: 100%; max-width: 552px; height: 167px; border: 0; border-radius: 10px; }
 .achat .avis { font-size: 14px; }
 .achat .bouton { cursor: pointer; }
+.achat.bientot { grid-template-columns: 1fr; } /* gabarit pas encore en vente : pas de bouton */
 .retour-services { text-align: center; }
 .retour-services .actions { margin-top: 24px; display: flex; justify-content: center; }
 @media (max-width: 960px) {
