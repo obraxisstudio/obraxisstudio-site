@@ -55,7 +55,7 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .nav a:hover { color: var(--blanc); text-decoration: none; }
 .nav .langue { border: 1px solid var(--ligne); border-radius: 999px; padding: 4px 12px; color: var(--blanc); }
 /* Zone cliquable agrandie (au moins 24 px de haut), invisible : l'apparence ne change pas */
-.nav a { position: relative; }
+.nav a { position: relative; display: inline-flex; align-items: center; min-height: 24px; }
 .nav a::after { content: ""; position: absolute; top: -8px; bottom: -8px; left: -6px; right: -6px; }
 
 /* Accueil */
@@ -163,7 +163,8 @@ button.bouton { cursor: pointer; line-height: inherit; margin: 0; }
 }
 @media (max-width: 560px) {
   .conteneur { padding: 0 16px; }
-  .nav { gap: 16px; }
+  .nav { gap: 14px; }
+  .nav a { letter-spacing: 0.1em; }
   .nav .cache-tel { display: none; }
   .hero { min-height: 78vh; padding: 72px 0 64px; }
 }
