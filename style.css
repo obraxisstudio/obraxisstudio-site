@@ -419,3 +419,39 @@ button.bouton { cursor: pointer; line-height: inherit; margin: 0; }
 .partager:hover { color: var(--lueur); }
 .partager:focus-visible { outline: 2px solid var(--lueur); outline-offset: 2px; }
 .partage-msg { min-height: 1.5em; color: var(--lueur); }
+/* Page Gabarits (chantier 105) : une carte par gabarit, prévue pour 3 */
+.gabarits { display: grid; gap: 24px; }
+.gabarit { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); background: var(--bleu-nuit); border: 1px solid var(--ligne); border-radius: 18px; overflow: hidden; }
+.gabarit > img { align-self: center; width: calc(100% - 28px); height: auto; aspect-ratio: 16 / 9; margin: 28px 0 28px 28px; border-radius: 12px; object-fit: cover; object-position: left top; background: var(--nuit); }
+.gabarit .corps { padding: 32px 36px 36px; display: flex; flex-direction: column; align-items: flex-start; }
+.gabarit h2 { font-size: 26px; margin: 12px 0 10px; }
+.gabarit p { color: var(--argent); font-size: 15px; margin: 0 0 12px; }
+.gabarit p strong { color: var(--blanc); font-weight: 500; }
+.gabarit .actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 8px 0 0; }
+.achat { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: 8px 36px; align-items: center; border-top: 1px solid var(--ligne); padding: 24px 36px 28px 28px; }
+.achat .avis { margin: 0; color: var(--argent); }
+.achat > .bouton, .achat iframe { grid-column: 2; grid-row: 1 / span 2; justify-self: start; }
+.achat iframe { display: block; width: 100%; max-width: 552px; height: 167px; border: 0; border-radius: 10px; }
+.achat .avis { font-size: 14px; }
+.achat .bouton { cursor: pointer; }
+.retour-services { text-align: center; }
+.retour-services .actions { margin-top: 24px; display: flex; justify-content: center; }
+@media (max-width: 960px) {
+  .gabarit { grid-template-columns: 1fr; max-width: 620px; margin: 0 auto; }
+  .gabarit > img { width: 100%; margin: 0; border-radius: 0; }
+  .gabarit .corps { padding: 24px 22px 28px; }
+  .achat { grid-template-columns: 1fr; padding: 22px 22px 26px; gap: 14px; }
+  .achat > .bouton, .achat iframe { grid-column: 1; grid-row: auto; }
+}
+/* Menu à 5 liens sur petit téléphone (chantier 105) */
+@media (max-width: 420px) {
+  .entete .conteneur { gap: 10px; }
+  .nav { gap: 11px; }
+  .nav a { letter-spacing: 0.05em; font-size: 12px; }
+  .nav .langue { padding: 4px 9px; }
+}
+@media (max-width: 350px) {
+  .nav { gap: 8px; }
+  .nav a { letter-spacing: 0.02em; font-size: 11px; }
+}
+@media (max-width: 700px) { .nav .cache-tel { display: none; } }
