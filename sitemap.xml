@@ -64,4 +64,18 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://obraxisstudio.com/le-signal/presse/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://obraxisstudio.com/en/le-signal/press/"/>
   </url>
+  <url>
+    <loc>https://obraxisstudio.com/le-signal/journal/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://obraxisstudio.com/le-signal/journal/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://obraxisstudio.com/en/le-signal/journal/"/>
+    <image:image><image:loc>https://obraxisstudio.com/img/le-signal/journal-2026-12-archives.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://obraxisstudio.com/en/le-signal/journal/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://obraxisstudio.com/le-signal/journal/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://obraxisstudio.com/en/le-signal/journal/"/>
+    <image:image><image:loc>https://obraxisstudio.com/img/le-signal/journal-2026-12-archives.jpg</image:loc></image:image>
+  </url>
 </urlset>
