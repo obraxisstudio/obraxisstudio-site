@@ -10,14 +10,22 @@
 <link rel="icon" href="../img/icone.svg" type="image/svg+xml">
 <link rel="preload" href="../../polices/cormorant-garamond-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../polices/mulish-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../style.css?v=107">
+<script>document.documentElement.className = "js";</script>
+<script src="../../commun.js?v=107" defer></script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"HairSalon","name":"Ciselia (fictional business)","telephone":"+1-450-555-0163","email":"rdv@ciselia.example","priceRange":"$$",
+"address":{"@type":"PostalAddress","streetAddress":"123 rue Principale, Unit 2","addressLocality":"Saint-Exemple","addressRegion":"QC","addressCountry":"CA"},
+"openingHours":["Tu-We 09:00-17:00","Th-Fr 09:00-20:00","Sa 09:00-15:00"]}
+</script>
 </head>
 <body>
 <a class="saut" href="#contenu">Skip to content</a>
 <div class="exemple-bandeau" role="note"><p><span class="eb-titre">Exemple — entreprise fictive / Sample — fictional business</span> Demo site for Obraxis Studio's <strong>Complete</strong> package. <a href="https://obraxisstudio.com/en/services/">See the packages</a></p></div>
 <header class="entete"><div class="cont">
 <a class="logo" href="./"><svg viewBox="0 0 64 64" width="44" height="44" aria-hidden="true"><path d="M45.5 17.5A20 20 0 1 0 45.5 46.5" fill="none" stroke="#6E2F45" stroke-width="3.2" stroke-linecap="round"/><path d="M19 49L49 13" stroke="#B08354" stroke-width="1.6" stroke-linecap="round"/><circle cx="49" cy="13" r="2.6" fill="#B08354"/></svg><span>Ciselia</span></a>
-<nav class="nav" aria-label="Main menu"><ul><li><a href="./" aria-current="page">Home</a></li><li><a href="services.html">Services & prices</a></li><li><a href="equipe.html">Our team</a></li><li><a href="rendez-vous.html" class="rdv">Book</a></li><li><a href="../" lang="fr" aria-label="Version française">FR</a></li></ul></nav>
+<button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu-principal">Menu</button>
+<nav class="nav" id="menu-principal" aria-label="Main menu"><ul><li><a href="./" aria-current="page">Home</a></li><li><a href="services.html">Services & prices</a></li><li><a href="equipe.html">Our team</a></li><li><a href="rendez-vous.html" class="rdv">Book</a></li><li><a href="../" lang="fr" aria-label="Version française">FR</a></li></ul></nav>
 </div></header>
 <main id="contenu">
 <div class="heros"><div class="cont"><div>
@@ -25,7 +33,7 @@
 <h1>A cut designed for you, an hour just for you.</h1>
 <p class="intro">At Ciselia, every appointment starts with a real conversation. We look at your hair, your routine and your style, then we cut.</p>
 <div class="boutons"><a class="btn btn-plein" href="rendez-vous.html">Book an appointment</a><a class="btn btn-vide" href="services.html">See prices</a></div>
-</div><img src="../img/heros.svg" width="440" height="560" alt=""></div></div>
+</div><img class="arche" src="../img/coupe.jpg" srcset="../img/coupe-petit.jpg 450w, ../img/coupe.jpg 900w" sizes="(min-width: 880px) 34vw, 90vw" width="900" height="1125" alt="Blonde bob haircut, seen from behind, at the salon"></div></div>
 <section class="sombre"><div class="cont"><span class="fin">The Ciselia experience</span><h2>Three things we never rush</h2>
 <div class="trois"><div><p class="num">01</p><h3>The consultation</h3><p>Ten minutes to understand what you want, and what will truly suit you.</p></div>
 <div><p class="num">02</p><h3>Precise work</h3><p>Finely crafted cuts that fall well and grow out well, until your next visit.</p></div>
@@ -33,13 +41,31 @@
 <section><div class="cont"><span class="fin">Prices</span><h2>Our most popular services</h2><div class="tarifs"><div><h3 class="h3">Cuts</h3><ul><li><span>Cut and style<small>Short to medium hair</small></span><span>$65</span></li><li><span>Long hair cut</span><span>$80</span></li><li><span>Men's cut</span><span>$40</span></li><li><span>Kids' cut<small>12 and under</small></span><span>$30</span></li></ul></div><div><h3 class="h3">Colour</h3><ul><li><span>Root touch-up</span><span>$85</span></li><li><span>Full colour</span><span>from $110</span></li><li><span>Balayage<small>Consultation included</small></span><span>from $180</span></li><li><span>Gloss<small>Shine and tone</small></span><span>$45</span></li></ul></div></div>
 <p class="note"><a href="services.html">All services and prices</a></p></div></section>
 <section class="bande"><div class="cont"><span class="fin">Our team</span><h2>Three stylists, three specialties</h2><div class="equipe"><div><img src="../img/equipe-l.svg" width="300" height="360" alt="" loading="lazy"><p class="role">Founder · Cuts</p><h3 class="h3">Léa</h3><p>Fifteen years with scissors. She loves cuts that are easy to style in the morning.</p></div><div><img src="../img/equipe-s.svg" width="300" height="360" alt="" loading="lazy"><p class="role">Colourist</p><h3 class="h3">Samuel</h3><p>Natural balayage and colour that lasts. He always starts with a consultation.</p></div><div><img src="../img/equipe-i.svg" width="300" height="360" alt="" loading="lazy"><p class="role">Evening styles</p><h3 class="h3">Inès</h3><p>Weddings, proms and big occasions. Free trial for brides.</p></div></div></div></section>
+<section><div class="cont"><span class="fin">At the salon</span><h2>The work speaks for itself</h2><div class="galerie">
+<figure class="g-grand"><img src="../img/meches.jpg" srcset="../img/meches-petit.jpg 700w, ../img/meches.jpg 1400w" sizes="(min-width: 800px) 60vw, 100vw" width="1400" height="933" alt="Close-up of blonde hair with natural highlights" loading="lazy"><figcaption>Balayage with natural highlights</figcaption></figure>
+<figure><img src="../img/soin-petit.jpg" width="700" height="467" alt="A hairdresser working on wet hair, seen from behind" loading="lazy"><figcaption>Treatment and cut on wet hair</figcaption></figure>
+<figure><img src="../img/ciseaux-petit.jpg" width="700" height="467" alt="Professional hair scissors lined up" loading="lazy"><figcaption>Sharp scissors, every week</figcaption></figure>
+</div><p class="mention">Royalty-free photos, for the sample. On a real site: your own work.</p></div></section>
+<section class="bande"><div class="cont"><span class="fin">Reviews</span><h2>What people tell us</h2><div class="avis">
+<blockquote><p>“For the first time, my cut looks as good in the morning as it did on the day of the appointment.”</p><footer>Fictional customer, Saint-Exemple</footer></blockquote>
+<blockquote><p>“Samuel took the time to explain the balayage before starting. A very natural result.”</p><footer>Fictional customer, Saint-Exemple</footer></blockquote>
+<blockquote><p>“Thursday evening appointments after work: finally a salon that thinks of us.”</p><footer>Fictional customer, Saint-Exemple</footer></blockquote>
+</div><p class="mention">Fictional reviews, for the sample. On a real site, these are the words of real customers, with their permission.</p></div></section>
+<section><div class="cont etroit"><span class="fin">Questions</span><h2>Before your visit</h2><div class="faq">
+<details><summary>How long does an appointment take?</summary><p>About 1 hour for a cut, 2 to 3 hours for a balayage. We tell you when we confirm the time.</p></details>
+<details><summary>Should I come with washed hair?</summary><p>No. A shampoo is included in all our services.</p></details>
+<details><summary>What if I need to cancel?</summary><p>It's free up to 24 hours before. A quick call or email is enough.</p></details>
+<details><summary>Do you do a test before colouring?</summary><p>Yes, a sensitivity test 48 hours before any first colour. It's free and takes 5 minutes.</p></details>
+<details><summary>Do you sell gift cards?</summary><p>Yes, for any amount, at the salon.</p></details>
+</div></div></section>
 </main>
 <footer class="pied"><div class="cont">
 <div><p class="marque"><svg viewBox="0 0 64 64" width="36" height="36" aria-hidden="true"><path d="M45.5 17.5A20 20 0 1 0 45.5 46.5" fill="none" stroke="#F8F4F0" stroke-width="3.2" stroke-linecap="round"/><path d="M19 49L49 13" stroke="#D9B07F" stroke-width="1.6" stroke-linecap="round"/><circle cx="49" cy="13" r="2.6" fill="#D9B07F"/></svg><span>Ciselia</span></p><p>Hair salon in Saint-Exemple. Cuts, colour and treatments, by appointment.</p>
 <p><a href="tel:+14505550163">450-555-0163</a><br><a href="mailto:rdv@ciselia.example">rdv@ciselia.example</a></p></div>
-<div><h2>Find us</h2><p>123 Principale Street, Unit 2<br>Saint-Exemple, Quebec</p></div>
+<div><h2>Find us</h2><p>123 rue Principale, Unit 2<br>Saint-Exemple, Quebec</p></div>
 <div><h2>Hours</h2><p>Tuesday and Wednesday: 9 a.m. to 5 p.m.<br>Thursday and Friday: 9 a.m. to 8 p.m.<br>Saturday: 9 a.m. to 3 p.m.</p></div>
-<div class="bas"><p>© 2026 Ciselia — fictional business.</p><p>Sample website and identity by Obraxis Studio. <a href="identite.html">See the brand identity delivered</a></p></div>
+<div class="bas"><p>© 2026 Ciselia — fictional business.</p><p><a href="confidentialite.html">Privacy policy</a> · <a href="../../credits.html#en">Photo credits</a> · Sample website and identity by Obraxis Studio. <a href="identite.html">See the brand identity delivered</a></p></div>
 </div></footer>
+<div class="barre-appel"><a href="tel:+14505550163">Call</a><a href="rendez-vous.html">Book</a></div>
 </body>
 </html>

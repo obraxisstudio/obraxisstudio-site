@@ -5,53 +5,147 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Brindemie — café-boulangerie (exemple fictif)</title>
-<meta name="description" content="Exemple de site d'une page pour un café-boulangerie fictif, réalisé par Obraxis Studio (forfait Essentiel).">
-<meta name="theme-color" content="#FBF6EE">
+<meta name="description" content="Exemple de site d'une page pour un café-boulangerie fictif, réalisé par Obraxis Studio (forfait Essentiel) : menu, heures, réservation de pain, en français et en anglais.">
+<link rel="alternate" hreflang="fr-CA" href="https://obraxisstudio.com/exemples/brindemie/">
+<link rel="alternate" hreflang="en-CA" href="https://obraxisstudio.com/exemples/brindemie/en/">
+<meta name="theme-color" content="#2B1D14">
 <link rel="icon" href="img/icone.svg" type="image/svg+xml">
 <link rel="preload" href="../polices/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../polices/karla-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css">
+<link rel="preload" href="img/four.jpg" as="image" imagesrcset="img/four-petit.jpg 700w, img/four.jpg 1400w" imagesizes="(min-width: 860px) 46vw, 100vw">
+<link rel="stylesheet" href="style.css?v=107">
+<script>document.documentElement.className = "js";</script>
+<script src="../commun.js?v=107" defer></script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Bakery","name":"Brindemie (entreprise fictive)","telephone":"+1-514-555-0142","email":"bonjour@brindemie.example","servesCuisine":"Boulangerie, café","priceRange":"$",
+"address":{"@type":"PostalAddress","streetAddress":"123, rue Principale","addressLocality":"Saint-Exemple","addressRegion":"QC","addressCountry":"CA"},
+"openingHours":["We-Th 07:00-17:00","Fr 07:00-18:00","Sa 08:00-16:00","Su 08:00-15:00"]}
+</script>
 </head>
 <body>
 <a class="saut" href="#contenu">Aller au contenu</a>
 <div class="exemple-bandeau" role="note"><p><span class="eb-titre">Exemple — entreprise fictive / Sample — fictional business</span> Site de démonstration du forfait <strong>Essentiel</strong> d'Obraxis Studio. <a href="https://obraxisstudio.com/services/">Voir les forfaits</a></p></div>
 <header class="entete"><div class="cont">
 <a class="logo" href="./"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#2B1D14"/><path d="M6 24c0-9 4.5-14 10-14s10 5 10 14z" fill="#D99A55"/><path d="M11 17c3-1.5 7-1.5 10 0M10 21c4-1.5 8-1.5 12 0" stroke="#F3CF97" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg>Brindemie</a>
-<nav class="nav" aria-label="Menu principal"><a href="#comptoir">Le comptoir</a><a href="#menu">Menu</a><a href="#heures">Heures</a><a href="#contact">Contact</a><a class="langue" href="en/" lang="en" aria-label="English version">EN</a></nav>
+<a class="tel-entete" href="tel:+15145550142">514 555-0142</a>
+<a class="langue" href="en/" lang="en" hreflang="en" aria-label="English version">EN</a>
+<button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu-principal">Menu</button>
+<nav class="nav" id="menu-principal" aria-label="Menu principal"><a href="#comptoir">Le comptoir</a><a href="#menu">Menu</a><a href="#commander">Réserver un pain</a><a href="#heures">Heures</a><a href="#questions">Questions</a></nav>
 </div></header>
 <main id="contenu">
 <div class="heros"><div class="cont">
 <div>
-<p class="surtitre">Café-boulangerie de quartier</p>
+<p class="surtitre">Café-boulangerie de quartier · Saint-Exemple</p>
 <h1>Du pain au levain, du bon café et le temps de s'asseoir.</h1>
-<p class="intro">Chez Brindemie, le pain lève toute la nuit, les croissants sortent du four à 7 h et la machine à espresso ne prend jamais congé.</p>
-<div class="boutons"><a class="btn btn-plein" href="#menu">Voir le menu</a><a class="btn btn-vide" href="#contact">Commander un pain</a></div>
-<p class="ouvert">Ouvert du mercredi au dimanche, dès 7 h</p>
+<p class="intro">Chez Brindemie, le pain lève toute la nuit, les croissants sortent du four à 7 h et la machine à espresso ne prend jamais congé.</p>
+<div class="boutons"><a class="btn btn-plein" href="#menu">Voir le menu</a><a class="btn btn-vide" href="#commander">Réserver un pain</a></div>
+<p class="statut" data-statut data-ouvert="Ouvert en ce moment, jusqu'à {h}" data-ferme="Fermé en ce moment · ouvert du mercredi au dimanche, dès 7 h en semaine">Ouvert du mercredi au dimanche, dès 7 h en semaine</p>
 </div>
-<img src="img/heros.svg" width="520" height="440" alt="">
+<figure class="photo-heros">
+<img src="img/four.jpg" srcset="img/four-petit.jpg 700w, img/four.jpg 1400w" sizes="(min-width: 860px) 46vw, 100vw" width="1400" height="933" alt="Des miches de pain dorées alignées sur les tablettes d'un four">
+<p class="tampon" aria-hidden="true"><span>Sorti du four</span><strong>7 h</strong></p>
+</figure>
 </div></div>
+
 <section id="comptoir" class="sable"><div class="cont">
 <h2>Le comptoir</h2><p class="chapeau">Une petite boulangerie, trois promesses toutes simples.</p>
-<div class="trio"><div class="carte"><p class="num">24 h</p><h3>Levain maison</h3><p>Nos pains fermentent lentement, une nuit complète. Croûte qui chante, mie bien alvéolée.</p></div><div class="carte"><p class="num">7 h</p><h3>Sorti du four</h3><p>Croissants, chocolatines et brioches cuits chaque matin. Quand c'est fini, c'est fini.</p></div><div class="carte"><p class="num">12</p><h3>Places assises</h3><p>Quelques tables près de la vitrine pour lire, travailler ou jaser.</p></div></div>
+<div class="trio">
+<div class="carte"><img src="img/levain-petit.jpg" width="700" height="467" alt="" loading="lazy"><div class="carte-texte"><p class="num">24 h</p><h3>Levain maison</h3><p>Nos pains fermentent lentement, près de 24 heures. Croûte qui chante, mie bien alvéolée.</p></div></div>
+<div class="carte"><img src="img/brioche-petit.jpg" width="700" height="467" alt="" loading="lazy"><div class="carte-texte"><p class="num">7 h</p><h3>Sorti du four</h3><p>Croissants, chocolatines et brioches cuits chaque matin. Quand c'est fini, c'est fini.</p></div></div>
+<div class="carte"><img src="img/salle-petit.jpg" width="700" height="467" alt="" loading="lazy"><div class="carte-texte"><p class="num">12</p><h3>Places assises</h3><p>Quelques tables près de la vitrine pour lire, travailler ou jaser.</p></div></div>
+</div>
 </div></section>
+
 <section id="menu"><div class="cont">
 <h2>Menu</h2><p class="chapeau">Les prix incluent le service. Le menu change un peu selon les saisons.</p>
-<div class="menu"><div><h3>Pains au levain</h3><ul><li><span class="plat">Campagne<span class="desc">Farine blanche et seigle</span></span><span class="pts"></span><span class="prix">7,50 $</span></li><li><span class="plat">Grains entiers<span class="desc">Lin, tournesol, avoine</span></span><span class="pts"></span><span class="prix">8,25 $</span></li><li><span class="plat">Baguette<span class="desc">Croûte fine, cuite le matin</span></span><span class="pts"></span><span class="prix">3,75 $</span></li></ul></div><div><h3>Viennoiseries</h3><ul><li><span class="plat">Croissant au beurre</span><span class="pts"></span><span class="prix">3,50 $</span></li><li><span class="plat">Chocolatine</span><span class="pts"></span><span class="prix">3,95 $</span></li><li><span class="plat">Brioche cannelle et érable</span><span class="pts"></span><span class="prix">4,50 $</span></li></ul></div><div><h3>Café</h3><ul><li><span class="plat">Espresso<span class="desc">Simple ou double</span></span><span class="pts"></span><span class="prix">3,00 $</span></li><li><span class="plat">Latté<span class="desc">Lait ou boisson d'avoine</span></span><span class="pts"></span><span class="prix">5,25 $</span></li><li><span class="plat">Café filtre<span class="desc">Remplissage gratuit sur place</span></span><span class="pts"></span><span class="prix">2,95 $</span></li></ul></div><div><h3>Le midi</h3><ul><li><span class="plat">Sandwich du jour<span class="desc">Sur pain campagne, avec salade</span></span><span class="pts"></span><span class="prix">12,50 $</span></li><li><span class="plat">Soupe maison<span class="desc">Servie avec pain</span></span><span class="pts"></span><span class="prix">7,00 $</span></li><li><span class="plat">Biscuit avoine et chocolat</span><span class="pts"></span><span class="prix">2,75 $</span></li></ul></div></div>
-<p class="note">Allergies : nos produits peuvent contenir des noix, du lait, des œufs et du sésame. Demandez-nous !</p>
+<div class="menu">
+<div><h3>Pains au levain</h3><ul><li><span class="plat">Campagne<span class="desc">Farine blanche et seigle</span></span><span class="pts"></span><span class="prix">7,50 $</span></li><li><span class="plat">Grains entiers<span class="desc">Lin, tournesol, avoine</span></span><span class="pts"></span><span class="prix">8,25 $</span></li><li><span class="plat">Baguette<span class="desc">Croûte fine, cuite le matin</span></span><span class="pts"></span><span class="prix">3,75 $</span></li></ul></div>
+<div><h3>Viennoiseries</h3><ul><li><span class="plat">Croissant au beurre</span><span class="pts"></span><span class="prix">3,50 $</span></li><li><span class="plat">Chocolatine</span><span class="pts"></span><span class="prix">3,95 $</span></li><li><span class="plat">Brioche cannelle et érable</span><span class="pts"></span><span class="prix">4,50 $</span></li></ul></div>
+<div><h3>Café</h3><ul><li><span class="plat">Espresso<span class="desc">Simple ou double</span></span><span class="pts"></span><span class="prix">3,00 $</span></li><li><span class="plat">Latté<span class="desc">Lait ou boisson d'avoine</span></span><span class="pts"></span><span class="prix">5,25 $</span></li><li><span class="plat">Café filtre<span class="desc">Remplissage gratuit sur place</span></span><span class="pts"></span><span class="prix">2,95 $</span></li></ul></div>
+<div><h3>Le midi</h3><ul><li><span class="plat">Sandwich du jour<span class="desc">Sur pain campagne, avec salade</span></span><span class="pts"></span><span class="prix">12,50 $</span></li><li><span class="plat">Soupe maison<span class="desc">Servie avec pain</span></span><span class="pts"></span><span class="prix">7,00 $</span></li><li><span class="plat">Biscuit avoine et chocolat</span><span class="pts"></span><span class="prix">2,75 $</span></li></ul></div>
+</div>
+<p class="note">Allergies : nos produits peuvent contenir des noix, du lait, des œufs et du sésame. Demandez-nous !</p>
+<div class="bande-photos">
+<figure><img src="img/tranches-petit.jpg" width="700" height="467" alt="Une miche au levain tranchée sur une planche" loading="lazy"><figcaption>Le campagne, tranché sur demande</figcaption></figure>
+<figure><img src="img/latte-petit.jpg" width="700" height="467" alt="Un latté servi avec un dessin de feuille dans la mousse" loading="lazy"><figcaption>Latté, lait ou boisson d'avoine</figcaption></figure>
+<figure><img src="img/baguettes-petit.jpg" width="700" height="467" alt="Des baguettes dorées tout juste sorties du four" loading="lazy"><figcaption>Baguettes du matin</figcaption></figure>
+</div>
 </div></section>
+
+<section id="commander" class="sable"><div class="cont deux">
+<div>
+<h2>Réserver un pain</h2>
+<p class="chapeau">Réservez la veille avant 15 h : votre pain vous attend au comptoir, à votre nom. Vous payez sur place.</p>
+<form class="demande" action="#" method="post" data-requis="Ce champ est nécessaire." data-courriel="Vérifiez l'adresse courriel (exemple : nom@domaine.com)." data-demo="Exemple : rien n'a été envoyé. Sur un vrai site, la réservation arrive tout de suite dans la boîte courriel de la boulangerie.">
+<div class="champ"><label for="nom">Votre nom</label><input id="nom" name="nom" autocomplete="name" required></div>
+<div class="champ"><label for="tel">Téléphone</label><input id="tel" name="tel" type="tel" autocomplete="tel" required></div>
+<div class="champs-2">
+<div class="champ"><label for="pain">Quel pain ?</label><select id="pain" name="pain"><option>Campagne</option><option>Grains entiers</option><option>Baguette</option><option>Un peu de tout (précisez plus bas)</option></select></div>
+<div class="champ"><label for="qte">Combien ?</label><input id="qte" name="qte" type="number" min="1" max="30" value="1" inputmode="numeric" required></div>
+</div>
+<div class="champ"><label for="jour">Jour de cueillette</label><select id="jour" name="jour"><option>Mercredi</option><option>Jeudi</option><option>Vendredi</option><option>Samedi</option><option>Dimanche</option></select></div>
+<div class="champ"><label for="note">Une précision ? (facultatif)</label><textarea id="note" name="note" rows="3"></textarea></div>
+<div class="champ"><div class="case"><input id="accord" type="checkbox" name="accord" required><label for="accord">J'accepte que Brindemie utilise ces renseignements pour ma réservation.</label></div><p class="petit"><a href="confidentialite.html">Politique de confidentialité</a></p></div>
+<div class="piege" aria-hidden="true"><label for="site">Laissez ce champ vide</label><input id="site" name="site" tabindex="-1" autocomplete="off"></div>
+<button class="btn btn-plein" type="submit">Réserver mon pain</button>
+<p class="statut-form" role="status"></p>
+</form>
+</div>
+<aside class="groupe">
+<h3>Pour un groupe ?</h3>
+<p>Bureau, fête de famille, réunion : plateaux de viennoiseries et boîtes de café pour 10 à 40 personnes. Demandez 48 h à l'avance.</p>
+<p><a class="btn btn-vide" href="tel:+15145550142">Appeler : 514 555-0142</a></p>
+<p><a href="mailto:bonjour@brindemie.example">bonjour@brindemie.example</a></p>
+</aside>
+</div></section>
+
+<section class="avis"><div class="cont">
+<h2>Ce que disent nos clients</h2>
+<div class="trio">
+<blockquote><p>« Le campagne du samedi est devenu une tradition chez nous. On le réserve le vendredi, il est toujours là. »</p><footer>Client fictif, Saint-Exemple</footer></blockquote>
+<blockquote><p>« Le meilleur latté du quartier, et une table au soleil pour travailler une heure. »</p><footer>Cliente fictive, Saint-Exemple</footer></blockquote>
+<blockquote><p>« Ils ont fait les plateaux pour notre réunion d'équipe : livrés à l'heure, rien n'est resté. »</p><footer>Client fictif, Saint-Exemple</footer></blockquote>
+</div>
+<p class="note">Avis fictifs, pour l'exemple. Sur un vrai site, ce sont les mots de vrais clients, avec leur permission.</p>
+</div></section>
+
 <section id="heures" class="sable"><div class="cont deux">
 <div><h2>Heures et adresse</h2>
 <address>123, rue Principale<br>Saint-Exemple (Québec)</address>
-<p>Stationnement gratuit dans la rue. Accès sans marche par la porte avant.</p></div>
-<table><caption class="saut-cap">Heures d'ouverture</caption><thead><tr><th scope="col">Jour</th><th scope="col">Heures</th></tr></thead><tbody><tr><th scope="row">Lundi</th><td class="ferme">Fermé</td></tr><tr><th scope="row">Mardi</th><td class="ferme">Fermé</td></tr><tr><th scope="row">Mercredi</th><td>7 h à 17 h</td></tr><tr><th scope="row">Jeudi</th><td>7 h à 17 h</td></tr><tr><th scope="row">Vendredi</th><td>7 h à 18 h</td></tr><tr><th scope="row">Samedi</th><td>8 h à 16 h</td></tr><tr><th scope="row">Dimanche</th><td>8 h à 15 h</td></tr></tbody></table>
+<p>Stationnement gratuit dans la rue. Accès sans marche par la porte avant.</p>
+<p><a href="tel:+15145550142">514 555-0142</a><br><a href="mailto:bonjour@brindemie.example">bonjour@brindemie.example</a></p></div>
+<table data-heures data-aujourdhui="aujourd'hui"><caption class="saut-cap">Heures d'ouverture</caption><thead><tr><th scope="col">Jour</th><th scope="col">Heures</th></tr></thead><tbody>
+<tr data-jour="1"><th scope="row">Lundi</th><td class="ferme">Fermé</td></tr>
+<tr data-jour="2"><th scope="row">Mardi</th><td class="ferme">Fermé</td></tr>
+<tr data-jour="3" data-heures="7-17"><th scope="row">Mercredi</th><td>7 h à 17 h</td></tr>
+<tr data-jour="4" data-heures="7-17"><th scope="row">Jeudi</th><td>7 h à 17 h</td></tr>
+<tr data-jour="5" data-heures="7-18"><th scope="row">Vendredi</th><td>7 h à 18 h</td></tr>
+<tr data-jour="6" data-heures="8-16"><th scope="row">Samedi</th><td>8 h à 16 h</td></tr>
+<tr data-jour="0" data-heures="8-15"><th scope="row">Dimanche</th><td>8 h à 15 h</td></tr>
+</tbody></table>
 </div></section>
+
+<section id="questions"><div class="cont etroit">
+<h2>Questions fréquentes</h2>
+<div class="faq">
+<details><summary>Avez-vous des produits sans gluten ?</summary><p>Non : notre fournil est plein de farine de blé et de seigle, on ne peut pas garantir l'absence de gluten. Nos biscuits avoine et chocolat contiennent aussi du blé.</p></details>
+<details><summary>Puis-je réserver un pain pour le jour même ?</summary><p>Appelez-nous le matin : s'il en reste, on le met de côté avec plaisir. Pour être certain, réservez la veille avant 15 h.</p></details>
+<details><summary>Quels modes de paiement acceptez-vous ?</summary><p>Carte de débit, carte de crédit, paiement sans contact et argent comptant.</p></details>
+<details><summary>Les chiens sont-ils les bienvenus ?</summary><p>Sur la terrasse, oui, avec un bol d'eau. À l'intérieur, seulement les chiens d'assistance.</p></details>
+<details><summary>Y a-t-il le Wi-Fi ?</summary><p>Oui, gratuit. Le mot de passe est écrit au comptoir.</p></details>
+</div>
+</div></section>
+
 <section id="contact" class="contact"><div class="cont">
-<h2>Une commande, une question ?</h2>
-<p class="chapeau">Réservez votre pain la veille avant 15 h : il vous attendra au comptoir. Pour les commandes de groupe (bureaux, fêtes), écrivez-nous.</p>
-<div class="boutons"><a class="btn btn-plein" href="tel:+15145550142">Appeler : 514 555-0142</a><a class="btn btn-vide" href="mailto:bonjour@brindemie.example">Écrire un courriel</a></div>
-<p>bonjour@brindemie.example</p>
+<h2>Une commande, une question ?</h2>
+<p class="chapeau">Un appel suffit. Pour les commandes de groupe (bureaux, fêtes), écrivez-nous.</p>
+<div class="boutons"><a class="btn btn-plein" href="tel:+15145550142">Appeler : 514 555-0142</a><a class="btn btn-vide" href="mailto:bonjour@brindemie.example">Écrire un courriel</a></div>
 </div></section>
 </main>
-<footer class="pied"><div class="cont"><p>© 2026 Brindemie — entreprise fictive.</p><p>Site d'exemple créé par Obraxis Studio.</p></div></footer>
+<footer class="pied"><div class="cont">
+<p>© 2026 Brindemie — entreprise fictive. Site d'exemple créé par Obraxis Studio.</p>
+<p><a href="confidentialite.html">Politique de confidentialité</a> · <a href="../credits.html">Crédits photos</a></p>
+</div></footer>
+<div class="barre-appel"><a href="tel:+15145550142">Appeler</a><a href="#commander">Réserver un pain</a></div>
 </body>
 </html>

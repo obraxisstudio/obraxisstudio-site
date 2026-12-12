@@ -120,3 +120,67 @@ caption{text-align:left;font:600 1.5rem/1.2 "Cormorant Garamond",serif;padding-b
 .publication p.gros{font:500 2rem/1.05 "Cormorant Garamond",serif;margin:0}
 .publication p.petit{font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;font-weight:700;margin:0}
 .liste-livre{columns:2 16rem;padding-left:1.2rem}
+
+/* ===== Chantier 107 : photos, menu du téléphone, formulaire, avis, questions ===== */
+.menu-btn{display:none;font:700 .8rem/1 "Mulish",sans-serif;letter-spacing:.14em;text-transform:uppercase;background:var(--encre);color:#fff;border:0;border-radius:99px;padding:.75rem 1.1rem;cursor:pointer}
+@media (max-width:819px){
+ .js .menu-btn{display:inline-block}
+ .js .entete .nav{display:none;width:100%}
+ .js .entete .nav.ouvert{display:block}
+ .js .entete .nav ul{flex-direction:column;align-items:stretch;gap:0;padding:.4rem 0 1rem}
+ .js .entete .nav li a{display:block;padding:.85rem .2rem;border-bottom:1px solid var(--ligne)}
+ .js .entete .nav li a.rdv{margin-top:.8rem;text-align:center;border-radius:99px}
+}
+img.arche{width:100%;max-width:440px;justify-self:center;aspect-ratio:4/5;object-fit:cover;border-radius:999px 999px 18px 18px;box-shadow:0 0 0 10px var(--ivoire),0 0 0 11px var(--laiton)}
+.galerie{display:grid;gap:1.2rem;margin-top:2rem}
+@media (min-width:800px){.galerie{grid-template-columns:1.6fr 1fr;grid-template-rows:auto auto}.galerie .g-grand{grid-row:1/3}}
+.galerie figure,.bande-photos figure{margin:0}
+.galerie img{width:100%;object-fit:cover;border-radius:14px;aspect-ratio:3/2}
+@media (min-width:800px){.galerie .g-grand img{aspect-ratio:auto;height:calc(100% - 2rem)}}
+.galerie figcaption{font-size:.9rem;color:var(--gris);margin-top:.45rem}
+.mention{font-size:.88rem;color:var(--gris);margin-top:1.2rem}
+.bande-photos{display:grid;gap:1rem;grid-template-columns:.8fr 1.2fr 1.2fr;margin:1rem 0 .5rem}
+.bande-photos img{width:100%;height:100%;max-height:300px;object-fit:cover;border-radius:14px}
+.bande-photos figure:first-child img{border-radius:999px 999px 14px 14px}
+@media (max-width:640px){.bande-photos{grid-template-columns:1fr 1fr}.bande-photos figure:last-child{display:none}}
+.reserver{margin:1rem 0 0}
+.reserver a{font-weight:700;font-size:.85rem;letter-spacing:.1em;text-transform:uppercase;text-underline-offset:4px}
+.avis{display:grid;gap:1.4rem;margin-top:2rem}
+@media (min-width:780px){.avis{grid-template-columns:repeat(3,1fr)}}
+.avis blockquote{margin:0;background:#fff;border:1px solid var(--ligne);border-radius:18px;padding:1.6rem}
+.avis blockquote p{font:500 1.35rem/1.35 "Cormorant Garamond",Georgia,serif;color:var(--encre)}
+.avis footer{font-size:.85rem;color:var(--gris)}
+.etroit>*{max-width:820px}
+.faq details{border-bottom:1px solid var(--ligne)}
+.faq summary{cursor:pointer;list-style:none;position:relative;padding:1rem 2.2rem 1rem 0;font:600 1.4rem/1.25 "Cormorant Garamond",Georgia,serif}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:.3rem;top:.85rem;font:400 1.6rem/1 "Mulish",sans-serif;color:var(--prune)}
+.faq details[open] summary::after{content:"–"}
+.faq summary:focus-visible{outline:2px solid var(--prune);outline-offset:3px}
+.faq details p{color:var(--gris);margin:0 0 1.1rem}
+/* formulaire */
+form.demande{display:grid;gap:1.1rem}
+.champ label{display:block;font-weight:700;margin-bottom:.3rem}
+.champ input:not([type=checkbox]),.champ select,.champ textarea{width:100%;font:inherit;color:var(--encre);background:#fff;border:1.5px solid #A8979D;border-radius:10px;padding:.7rem .85rem;min-height:3rem}
+.champ [aria-invalid=true]{border-color:#B3261E}
+.champ .case label{font-weight:400;margin:0}
+.case input{accent-color:var(--prune)}
+.petit{font-size:.88rem;margin:.4rem 0 0 1.75rem}
+.erreur{color:#B3261E;font-weight:700;font-size:.92rem;margin:.35rem 0 0}
+.piege{position:absolute;left:-9999px}
+.statut-form{margin:0;font-weight:700;color:var(--prune)}
+.statut-form.ok{background:var(--rose);border-radius:12px;padding:.85rem 1rem;color:var(--prune-f)}
+/* barre d'appel (téléphone) */
+.barre-appel{display:none}
+@media (max-width:700px){
+ body{padding-bottom:4.2rem}
+ .barre-appel{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--encre);box-shadow:0 -6px 20px rgba(0,0,0,.2)}
+ .barre-appel a{color:#fff;text-align:center;font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:.85rem;text-decoration:none;padding:1.15rem .5rem}
+ .barre-appel a+a{background:var(--prune)}
+}
+.page-simple{padding:3rem 0 4rem}
+.page-simple h2{font-size:1.8rem;margin-top:2rem}
+.chapeau{font-size:1.1rem;color:var(--gris);max-width:40rem}
+
+@media (max-width:779px){.equipe img{max-width:200px}}
+.titre-page+.bloc{padding-top:1.5rem}
