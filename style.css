@@ -475,3 +475,8 @@ button.bouton { cursor: pointer; line-height: inherit; margin: 0; }
   border-left: 9px solid var(--lueur); border-top: 5.5px solid transparent; border-bottom: 5.5px solid transparent;
 }
 .projet.gabarits .image { height: auto; align-self: center; }
+.hero .phrase { color: #C9CDD4; }
+.hero .phrase-claire { color: var(--blanc); font-size: clamp(16px, 2.2vw, 19px); line-height: 1.5; max-width: 30em; margin: 18px auto 0; }
+.hero .bouton.discret { background: rgba(15, 17, 22, 0.55); }
+.projet .exemples-liens { font-size: 15px; }
+.projet .exemples-liens a { color: var(--lueur); }
