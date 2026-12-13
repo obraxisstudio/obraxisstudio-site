@@ -456,3 +456,22 @@ button.bouton { cursor: pointer; line-height: inherit; margin: 0; }
   .nav a { letter-spacing: 0.02em; font-size: 11px; }
 }
 @media (max-width: 700px) { .nav .cache-tel { display: none; } }
+/* ===== Accueil : trois piliers + lien vidéo (chantier 114) ===== */
+.hero .phrase span { white-space: nowrap; }
+.hero .phrase .point { color: var(--lueur); }
+.lien-video {
+  display: inline-flex; align-items: center; margin-top: 26px; padding: 10px 14px;
+  background: none; border: 0; cursor: pointer; color: var(--argent);
+  font-family: var(--texte); font-weight: 500; text-transform: uppercase; letter-spacing: 0.14em; font-size: 13px;
+}
+.lien-video:hover, .lien-video:focus-visible { color: var(--blanc); }
+@media (max-width: 560px) {
+  .hero .phrase span:not(.point) { display: block; line-height: 2; }
+  .hero .phrase .point { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { .lien-video { animation: none !important; } }
+.lien-video .triangle {
+  display: inline-block; width: 0; height: 0; margin-right: 10px;
+  border-left: 9px solid var(--lueur); border-top: 5.5px solid transparent; border-bottom: 5.5px solid transparent;
+}
+.projet.gabarits .image { height: auto; align-self: center; }
