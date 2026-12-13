@@ -61,13 +61,14 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 /* Accueil */
 .hero {
   position: relative; overflow: hidden;
-  min-height: min(88vh, 760px);
   display: flex; align-items: center; justify-content: center; text-align: center;
   background:
     radial-gradient(ellipse 70% 55% at 50% 38%, rgba(30, 42, 61, 0.95), transparent 70%),
     var(--nuit);
-  padding: 96px 0 80px;
+  padding: 96px 0 48px;
 }
+/* Chantier 115 : le haut prend la hauteur de son contenu (plus de grand vide sous les boutons) */
+.hero + #projets { padding-top: 72px; }
 .hero::after {
   content: ""; position: absolute; left: 50%; bottom: -60%; width: 160%; aspect-ratio: 1;
   transform: translateX(-50%); border-radius: 50%;
@@ -166,7 +167,9 @@ button.bouton { cursor: pointer; line-height: inherit; margin: 0; }
   .nav { gap: 14px; }
   .nav a { letter-spacing: 0.1em; }
   .nav .cache-tel { display: none; }
-  .hero { min-height: 78vh; padding: 72px 0 64px; }
+  .hero { padding: 64px 0 40px; }
+  .hero + #projets { padding-top: 56px; }
+  .hero::after { bottom: auto; top: calc(100% - 28px); }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
