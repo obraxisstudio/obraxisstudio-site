@@ -94,4 +94,16 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://obraxisstudio.com/en/le-signal/journal/"/>
     <image:image><image:loc>https://obraxisstudio.com/img/le-signal/journal-2026-12-archives.jpg</image:loc></image:image>
   </url>
+  <url>
+    <loc>https://obraxisstudio.com/guides/site-petit-commerce/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://obraxisstudio.com/guides/site-petit-commerce/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://obraxisstudio.com/en/guides/small-business-website/"/>
+  </url>
+  <url>
+    <loc>https://obraxisstudio.com/en/guides/small-business-website/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://obraxisstudio.com/guides/site-petit-commerce/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://obraxisstudio.com/en/guides/small-business-website/"/>
+  </url>
 </urlset>
