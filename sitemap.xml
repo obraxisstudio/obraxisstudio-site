@@ -106,4 +106,28 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://obraxisstudio.com/guides/site-petit-commerce/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://obraxisstudio.com/en/guides/small-business-website/"/>
   </url>
+  <url>
+    <loc>https://obraxisstudio.com/guides/prix-site-petit-commerce/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://obraxisstudio.com/guides/prix-site-petit-commerce/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://obraxisstudio.com/en/guides/small-business-website-cost/"/>
+  </url>
+  <url>
+    <loc>https://obraxisstudio.com/en/guides/small-business-website-cost/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://obraxisstudio.com/guides/prix-site-petit-commerce/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://obraxisstudio.com/en/guides/small-business-website-cost/"/>
+  </url>
+  <url>
+    <loc>https://obraxisstudio.com/guides/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://obraxisstudio.com/guides/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://obraxisstudio.com/en/guides/"/>
+  </url>
+  <url>
+    <loc>https://obraxisstudio.com/en/guides/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://obraxisstudio.com/guides/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://obraxisstudio.com/en/guides/"/>
+  </url>
 </urlset>

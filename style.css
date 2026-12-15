@@ -483,3 +483,12 @@ button.bouton { cursor: pointer; line-height: inherit; margin: 0; }
 .hero .bouton.discret { background: rgba(15, 17, 22, 0.55); }
 .projet .exemples-liens { font-size: 15px; }
 .projet .exemples-liens a { color: var(--lueur); }
+
+/* Guides : tableau des prix, liste des guides (ch141) */
+.tableau-defile { overflow-x: auto; margin: 16px 0; }
+.tableau-prix { width: 100%; min-width: 520px; border-collapse: collapse; font-size: 15px; }
+.tableau-prix th, .tableau-prix td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--ligne); color: #D4D7DD; }
+.tableau-prix thead th { color: var(--argent); font-weight: 600; }
+.tableau-prix tbody th { color: var(--blanc); font-weight: 600; }
+.liste-guides { list-style: none; padding: 0; }
+.liste-guides li { padding: 18px 0; border-bottom: 1px solid var(--ligne); }
