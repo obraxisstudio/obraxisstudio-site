@@ -492,3 +492,13 @@ button.bouton { cursor: pointer; line-height: inherit; margin: 0; }
 .tableau-prix tbody th { color: var(--blanc); font-weight: 600; }
 .liste-guides { list-style: none; padding: 0; }
 .liste-guides li { padding: 18px 0; border-bottom: 1px solid var(--ligne); }
+
+/* Pages d'un gabarit (chantier 142) */
+.page-tete .surtitre a { color: inherit; text-decoration: none; }
+.page-tete .surtitre a:hover { text-decoration: underline; }
+.fiche-gabarit { padding-top: 0; border-top: 0; }
+.fiche-gabarit .texte-long { margin: 0 auto; }
+.capture { margin: 24px 0 32px; }
+.capture img { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--ligne); background: var(--nuit); }
+.capture figcaption { color: var(--argent); font-size: 14px; margin-top: 10px; }
+.fiche-gabarit .actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 8px 0 0; }
