@@ -2,13 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://obraxisstudio.com/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://obraxisstudio.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://obraxisstudio.com/en/"/>
   </url>
   <url>
     <loc>https://obraxisstudio.com/en/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://obraxisstudio.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://obraxisstudio.com/en/"/>
   </url>
@@ -213,5 +213,17 @@
     <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://obraxisstudio.com/affilies/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://obraxisstudio.com/en/affiliates/"/>
+  </url>
+  <url>
+    <loc>https://obraxisstudio.com/a-propos/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://obraxisstudio.com/a-propos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://obraxisstudio.com/en/about/"/>
+  </url>
+  <url>
+    <loc>https://obraxisstudio.com/en/about/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://obraxisstudio.com/a-propos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://obraxisstudio.com/en/about/"/>
   </url>
 </urlset>
