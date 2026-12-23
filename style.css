@@ -502,3 +502,34 @@ button.bouton { cursor: pointer; line-height: inherit; margin: 0; }
 .capture img { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--ligne); background: var(--nuit); }
 .capture figcaption { color: var(--argent); font-size: 14px; margin-top: 10px; }
 .fiche-gabarit .actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 8px 0 0; }
+
+/* Page Gabarits (chantier 274) : prix, démo et achat en haut, détails plus bas */
+.lecteur { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.page-tete.courte { padding: 48px 0 24px; }
+.section-offres { padding-top: 24px; }
+.solde { color: var(--lueur); font-size: 15px; margin: 0 0 16px; }
+.offres { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.offre { display: flex; flex-direction: column; background: var(--bleu-nuit); border: 1px solid var(--ligne); border-radius: 14px; overflow: hidden; scroll-margin-top: 90px; }
+.offre > img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 7; object-fit: cover; object-position: left top; }
+.offre .nom { padding: 16px 18px 0; }
+.offre h3 { font-size: 20px; margin: 0 0 2px; }
+.offre .nom p { color: var(--argent); font-size: 14px; margin: 0; }
+.offre .prix { color: var(--blanc); font-size: 18px; font-weight: 500; margin: 8px 18px 14px; }
+.offre .prix s, .offre .prix small { color: var(--argent); font-size: 14px; font-weight: 400; }
+.offre .actions { display: flex; gap: 10px; margin: auto 18px 18px; }
+.offre .bouton { flex: 1; padding: 13px 8px; text-align: center; letter-spacing: 0.04em; }
+.note-achat, .politique-retour { color: var(--argent); font-size: 14px; margin: 20px 0 0; }
+.politique-retour { margin-top: 10px; }
+.titre-details { margin: 72px 0 28px; }
+.gabarit h3 { font-size: 26px; margin: 12px 0 10px; }
+@media (max-width: 960px) { .offres { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 620px) {
+  .page-tete.courte { padding: 28px 0 12px; }
+  .section-offres { padding-top: 8px; }
+  .offres { grid-template-columns: 1fr; gap: 14px; }
+  .offre { display: grid; grid-template-columns: 116px minmax(0, 1fr); padding: 12px; gap: 0 14px; }
+  .offre > img { grid-row: 1 / span 2; height: 78px; aspect-ratio: auto; border-radius: 8px; }
+  .offre .nom { padding: 0; }
+  .offre .prix { margin: 4px 0 0; }
+  .offre .actions { grid-column: 1 / -1; margin: 12px 0 0; }
+}
