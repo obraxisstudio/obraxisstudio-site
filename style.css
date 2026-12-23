@@ -30,6 +30,8 @@ body {
 img { max-width: 100%; display: block; }
 a { color: var(--lueur); text-decoration: none; }
 a:hover { text-decoration: underline; text-underline-offset: 3px; }
+/* Liens dans le texte : soulignés, pour ne pas compter seulement sur la couleur */
+main p > a:not([class]), main li > a:not([class]) { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
 :focus-visible { outline: 2px solid var(--lueur); outline-offset: 3px; border-radius: 4px; }
 
 .saut { position: absolute; left: -9999px; }
