@@ -540,3 +540,15 @@ button.bouton { cursor: pointer; line-height: inherit; margin: 0; }
 .projet h2 { font-size: clamp(22px, 3vw, 28px); line-height: 1.25; margin: 16px 0; }
 .note-amazon { max-width: 860px; margin: 28px 0 0; color: var(--argent); font-size: 14px; }
 .projet .statut + .liens { margin: 24px 0 0; }
+
+/* Chantier 335 : menu à 7 entrées, le même partout */
+.nav { gap: 20px; letter-spacing: 0.09em; }
+.nav a { white-space: nowrap; }
+@media (max-width: 960px) { .nav .cache-tel { display: none; } }
+/* Téléphone : le logo garde sa taille, « Livres et jeux » devient « Livres » */
+.marque { flex-shrink: 0; }
+.actions { flex-wrap: wrap; }
+@media (max-width: 560px) { .nav .large { display: none; } .nav { gap: 11px; letter-spacing: 0.03em; font-size: 11.5px; } }
+@media (max-width: 420px) { .nav { gap: 9px; letter-spacing: 0; font-size: 11px; } .nav .langue { padding: 4px 7px; } .entete .conteneur { gap: 10px; } }
+@media (max-width: 350px) { .nav { gap: 7px; font-size: 10.5px; } .marque img { width: 28px; height: 28px; } .entete .conteneur { gap: 6px; } }
+.pied .liens { flex-wrap: wrap; row-gap: 10px; }
