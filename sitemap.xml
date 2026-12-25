@@ -2,13 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://obraxisstudio.com/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://obraxisstudio.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://obraxisstudio.com/en/"/>
   </url>
   <url>
     <loc>https://obraxisstudio.com/en/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://obraxisstudio.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://obraxisstudio.com/en/"/>
   </url>
@@ -225,5 +225,23 @@
     <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://obraxisstudio.com/a-propos/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://obraxisstudio.com/en/about/"/>
+  </url>
+  <url>
+    <loc>https://obraxisstudio.com/livres/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://obraxisstudio.com/livres/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://obraxisstudio.com/en/books/"/>
+    <image:image>
+      <image:loc>https://obraxisstudio.com/img/livre-horloge.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://obraxisstudio.com/en/books/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://obraxisstudio.com/livres/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://obraxisstudio.com/en/books/"/>
+    <image:image>
+      <image:loc>https://obraxisstudio.com/img/livre-horloge.jpg</image:loc>
+    </image:image>
   </url>
 </urlset>
