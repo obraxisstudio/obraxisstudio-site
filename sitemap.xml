@@ -268,4 +268,16 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://obraxisstudio.com/guides/soiree-mystere-equipe-a-distance/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://obraxisstudio.com/en/guides/remote-team-murder-mystery/"/>
   </url>
+  <url>
+    <loc>https://obraxisstudio.com/guides/jeu-evasion-a-deux-maison/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://obraxisstudio.com/guides/jeu-evasion-a-deux-maison/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://obraxisstudio.com/en/guides/two-player-escape-room-at-home/"/>
+  </url>
+  <url>
+    <loc>https://obraxisstudio.com/en/guides/two-player-escape-room-at-home/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://obraxisstudio.com/guides/jeu-evasion-a-deux-maison/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://obraxisstudio.com/en/guides/two-player-escape-room-at-home/"/>
+  </url>
 </urlset>
