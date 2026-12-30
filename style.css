@@ -552,3 +552,53 @@ button.bouton { cursor: pointer; line-height: inherit; margin: 0; }
 @media (max-width: 420px) { .nav { gap: 9px; letter-spacing: 0; font-size: 11px; } .nav .langue { padding: 4px 7px; } .entete .conteneur { gap: 10px; } }
 @media (max-width: 350px) { .nav { gap: 7px; font-size: 10.5px; } .marque img { width: 28px; height: 28px; } .entete .conteneur { gap: 6px; } }
 .pied .liens { flex-wrap: wrap; row-gap: 10px; }
+
+/* ===== Chantier 364 ===== */
+/* Menu : l'espace de « Livres et jeux » se perdait */
+.nav .large { white-space: pre; }
+/* Accueil : nouveautés d'abord, puis trois portes, puis les joueurs */
+.hero + .nouveautes { padding-top: 72px; }
+.offre > .vue { display: block; }
+.offre > .vue img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+.offres.sept { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+.offres.sept .offre { grid-column: span 3; }
+.offres.sept .offre:nth-child(-n+3) { grid-column: span 4; }
+.offres.sept .nom p { line-height: 1.5; margin-top: 6px; }
+.offre .bas { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin: auto 18px 18px; padding-top: 16px; }
+.offre .bas .prix { margin: 0; font-size: 17px; white-space: nowrap; }
+.offre .bas .actions { margin: 0; }
+.offre .bas .bouton { padding: 11px 20px; font-size: 12px; letter-spacing: 0.06em; white-space: nowrap; }
+.portes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.porte { display: flex; flex-direction: column; background: var(--bleu-nuit); border: 1px solid var(--ligne); border-radius: 14px; overflow: hidden; scroll-margin-top: 90px; }
+.porte .vue img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+.porte .corps { display: flex; flex-direction: column; align-items: flex-start; flex: 1; padding: 20px 22px 24px; }
+.porte h3 { font-size: 20px; margin: 0 0 10px; }
+.porte p { color: var(--argent); font-size: 16px; line-height: 1.55; margin: 0 0 10px; }
+.porte .exemples-liens { font-size: 14px; margin-bottom: 20px; }
+.porte .bouton { margin-top: auto; }
+.projet.large-image .image { aspect-ratio: auto; height: auto; align-self: center; background: none; padding: 32px 32px 32px 0; }
+.projet.large-image .image img { height: auto; object-fit: contain; border-radius: 12px; }
+@media (max-width: 1100px) {
+  .offres.sept { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .offres.sept .offre, .offres.sept .offre:nth-child(-n+3) { grid-column: auto; }
+  .offres.sept .offre:first-child { grid-column: 1 / -1; }
+}
+@media (min-width: 621px) and (max-width: 1100px) {
+  .offres.sept .offre:first-child { display: grid; grid-template-columns: 1fr 1fr; }
+  .offres.sept .offre:first-child .vue { grid-row: 1 / span 2; }
+}
+@media (max-width: 960px) { .portes { grid-template-columns: 1fr; } }
+@media (min-width: 621px) and (max-width: 960px) { .porte { display: grid; grid-template-columns: 1fr 1.1fr; align-items: center; } }
+@media (max-width: 820px) { .projet.large-image .image { padding: 0; } .projet.large-image .image img { border-radius: 0; } }
+@media (max-width: 620px) {
+  .hero + .nouveautes { padding-top: 48px; }
+  .nouveautes, #explorer { padding: 56px 0; }
+  .offres.sept { grid-template-columns: 1fr; gap: 12px; }
+  .offres.sept .offre { align-items: start; }
+  .offre > .vue { grid-row: 1; }
+  .offre > .vue img { height: 78px; aspect-ratio: auto; border-radius: 8px; }
+  .offres.sept h3 { font-size: 17px; letter-spacing: 0.08em; }
+  .offre .bas { grid-column: 1 / -1; margin: 0; padding-top: 10px; }
+  .portes { gap: 14px; }
+  .porte .corps { padding: 18px 18px 20px; }
+}
